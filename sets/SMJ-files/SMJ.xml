@@ -5,7 +5,7 @@
 			<name>SMJ</name>
 			<longname>Super Mario Brothers Jumpstart</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-11-24</releasedate>
+			<releasedate>2026-12-10</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -13,7 +13,7 @@
 			<name>Tuxedo Mario</name>
 			<text>Vigilance
 Whenever an enchantment you control enters, you gain 1 life and scry 1.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/0.png" num="10">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/0.png" num="13">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -31,7 +31,7 @@ Whenever an enchantment you control enters, you gain 1 life and scry 1.</text>
 			<name>Invisible Mario</name>
 			<text>Ward {3} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)
 Invisible Mario can&apos;t be blocked.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/1.png" num="12">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/1.png" num="20">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -50,7 +50,7 @@ Invisible Mario can&apos;t be blocked.</text>
 			<text>Flying
 Boo Mario can&apos;t block.
 Whenever a Hero you control attacks, you gain 1 life.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/2.png" num="15">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/2.png" num="28">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -68,7 +68,7 @@ Whenever a Hero you control attacks, you gain 1 life.</text>
 			<name>Runaway Watermelon</name>
 			<text>When this artifact enters, destroy up to one target artifact or enchantment. If a permanent you controlled was destroyed this way, you gain 3 life.
 {2}, {T}, Sacrifice this artifact: You gain 3 life.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/3.png" num="41">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/3.png" num="66">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -84,7 +84,7 @@ Whenever a Hero you control attacks, you gain 1 life.</text>
 		<card>
 			<name>Gelato Cataquacks</name>
 			<text>When this creature enters, return target creature an opponent controls to its owner&apos;s hand. If that creature was a token, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/4.png" num="11">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/4.png" num="18">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -99,22 +99,22 @@ Whenever a Hero you control attacks, you gain 1 life.</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Wrecking Crewmate</name>
-			<text>When this creature enters, choose one —
+			<name>Mario, Wrecking Crewmate</name>
+			<text>When Mario enters, choose one or two—
 • Destroy target artifact.
 • Destroy target enchantment.
 • You gain 3 life.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/5.png" num="42">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/5.png" num="62">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Citizen</type>
+				<type>Legendary Creature — Human Citizen</type>
 				<maintype>Creature</maintype>
 				<manacost>3GG</manacost>
 				<cmc>5</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>5/4</pt>
+				<pt>5/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -123,7 +123,7 @@ Whenever a Hero you control attacks, you gain 1 life.</text>
 			<text>Indestructible, haste
 When Superstar Mario enters, mill six cards, then return any number of Aura cards from your graveyard to the battlefield attached to Superstar Mario.
 At the beginning of your end step, sacrifice Superstar Mario.</text>
-			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/6.png" num="43">SMJ</set>
+			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/6.png" num="67">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -141,7 +141,7 @@ At the beginning of your end step, sacrifice Superstar Mario.</text>
 			<name>Guest Racer</name>
 			<text>When this creature enters, scry 2.
 This creature crews Vehicles as though its power were 2 greater.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/7.png" num="5">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/7.png" num="7">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -159,7 +159,7 @@ This creature crews Vehicles as though its power were 2 greater.</text>
 			<name>Princess Peach</name>
 			<text>Flying, vigilance
 Whenever Princess Peach enters or attacks, create a 1/1 green and white Fungus Hero creature token, then create a Super token attached to that creature. (A Super token is a colorless Aura token with enchant creature and &quot;Enchanted creature gets +1/+1.&quot;)</text>
-			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/8.png" num="7">SMJ</set>
+			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/8.png" num="10">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -190,7 +190,7 @@ Whenever Princess Peach enters or attacks, create a 1/1 green and white Fungus H
 		<card>
 			<name></name>
 			<text></text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/10.png" num="1">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/10.png" num="2">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -205,7 +205,7 @@ Whenever Princess Peach enters or attacks, create a 1/1 green and white Fungus H
 			<name>Koopa Kid</name>
 			<text>Menace
 When this creature enters, you draw a card and lose 1 life.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/11.png" num="18">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/11.png" num="34">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -223,7 +223,7 @@ When this creature enters, you draw a card and lose 1 life.</text>
 			<name>Princess Daisy</name>
 			<text>Whenever you draw your second card each turn, exile the top card of your library. You may play that card until your next end step.
 Whenever you play a land or cast a spell from anywhere other than your hand, put a +1/+1 counter on Princess Daisy.</text>
-			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/12.png" num="32">SMJ</set>
+			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/12.png" num="52">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -240,7 +240,7 @@ Whenever you play a land or cast a spell from anywhere other than your hand, put
 		<card>
 			<name>Friendly Toads</name>
 			<text>When this creature enters, you gain 1 life for each creature you control, then you gain 1 additional life for each legendary creature you control.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/13.png" num="4">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/13.png" num="6">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -259,7 +259,7 @@ Whenever you play a land or cast a spell from anywhere other than your hand, put
 			<text>Enchant creature you control
 When this Aura enters, draw a card.
 Enchanted creature has flying and expendable 1. (When that creature dies, create a 1/1 black Minion creature token with &quot;This token can&apos;t block.&quot;)</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/14.png" num="6">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/14.png" num="9">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -275,7 +275,7 @@ Enchanted creature has flying and expendable 1. (When that creature dies, create
 		<card>
 			<name>Excited Karter</name>
 			<text>This creature crews Vehicles using its toughness rather than its power.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/15.png" num="3">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/15.png" num="5">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -293,7 +293,7 @@ Enchanted creature has flying and expendable 1. (When that creature dies, create
 			<name>Clown Mario</name>
 			<text>Menace
 Whenever you play a land or cast a spell from anywhere other than your hand, target creature can&apos;t block this turn.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/16.png" num="23">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/16.png" num="39">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -311,7 +311,7 @@ Whenever you play a land or cast a spell from anywhere other than your hand, tar
 			<name>Thriving Moor</name>
 			<text>This land enters tapped. As it enters, choose a color other than black.
 {T}: Add {B} or one mana of the chosen color.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/17.png" num="48">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/17.png" num="72">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -327,7 +327,7 @@ Whenever you play a land or cast a spell from anywhere other than your hand, tar
 			<name>Thriving Bluff</name>
 			<text>This land enters tapped. As it enters, choose a color other than red.
 {T}: Add {R} or one mana of the chosen color.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/18.png" num="44">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/18.png" num="68">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -343,7 +343,7 @@ Whenever you play a land or cast a spell from anywhere other than your hand, tar
 			<name>Thriving Grove</name>
 			<text>This land enters tapped. As it enters, choose a color other than green.
 {T}: Add {G} or one mana of the chosen color.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/19.png" num="45">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/19.png" num="69">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -359,7 +359,7 @@ Whenever you play a land or cast a spell from anywhere other than your hand, tar
 			<name>Thriving Heath</name>
 			<text>This land enters tapped. As it enters, choose a color other than white.
 {T}: Add {W} or one mana of the chosen color.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/20.png" num="46">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/20.png" num="70">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -375,7 +375,7 @@ Whenever you play a land or cast a spell from anywhere other than your hand, tar
 			<name>Thriving Isle</name>
 			<text>This land enters tapped. As it enters, choose a color other than blue
 {T}: Add {U} or one mana of the chosen color.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/21.png" num="47">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/21.png" num="71">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -391,7 +391,7 @@ Whenever you play a land or cast a spell from anywhere other than your hand, tar
 			<name>Mario &amp; Luigi, Baby Buggy Duo</name>
 			<text>When Mario &amp; Luigi enter, create a 3/2 colorless Vehicle artifact token with crew 1.
 Whenever you attack with one or more Vehicles, target attacking Vehicle gains double strike until end of turn.</text>
-			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/22.png" num="30">SMJ</set>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/22.png" num="49">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -409,11 +409,11 @@ Whenever you attack with one or more Vehicles, target attacking Vehicle gains do
 			<name>Cookatiel, Kooky Cook</name>
 			<text>Flying, lifelink
 Whenever you gain life during your turn, put that many +1/+1 counters on Cookatiel.</text>
-			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/23.png" num="2">SMJ</set>
+			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/23.png" num="3">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Legendary Creature — Bird Minion Cook</type>
+				<type>Legendary Creature — Bird Minion Chef</type>
 				<maintype>Creature</maintype>
 				<manacost>3WW</manacost>
 				<cmc>5</cmc>
@@ -427,7 +427,7 @@ Whenever you gain life during your turn, put that many +1/+1 counters on Cookati
 			<name>Gloomtail, Trial Pit Boss</name>
 			<text>Flying, trample
 When Gloomtail enters, each non-Skeleton creature gets -3/-3 until end of turn. Whenever a creature dies this turn, each opponent loses 1 life and you gain 1 life.</text>
-			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/24.png" num="16">SMJ</set>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/24.png" num="30">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -473,7 +473,7 @@ When Gloomtail enters, each non-Skeleton creature gets -3/-3 until end of turn. 
 			<name>Topper, Broodal Leader</name>
 			<text>Whenever a token you control enters, you gain 1 life.
 {W}, {T}, Sacrifice a token: Put a +1/+1 counter on Topper. You gain 1 life.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/27.png" num="9">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/27.png" num="12">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -489,9 +489,9 @@ When Gloomtail enters, each non-Skeleton creature gets -3/-3 until end of turn. 
 		</card>
 		<card>
 			<name>Rango, Broodal Bouncer</name>
-			<text>When Rango enters, return target creature an opponent controls to its owner&apos;s hand.
+			<text>When Rango enters, exile up to one other target creature. Return it to the battlefield under its owner&apos;s control at the beginning of the next end step.
 Whenever Rango attacks, another target attacking creature you control gains flying until end of turn.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/28.png" num="13">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/28.png" num="22">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -509,7 +509,7 @@ Whenever Rango attacks, another target attacking creature you control gains flyi
 			<name>Hariet, Broodal Pyrotechnician</name>
 			<text>Double strike (This creature deals both first-strike and regular combat damage.)
 Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/29.png" num="28">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/29.png" num="45">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -527,7 +527,7 @@ Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until e
 			<name>Spewart, Broodal Entertainer</name>
 			<text>Menace
 Whenever a token you control enters during your turn, target creature an opponent controls gets -1/-1 until end of turn.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/30.png" num="20">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/30.png" num="36">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -545,7 +545,7 @@ Whenever a token you control enters during your turn, target creature an opponen
 			<name>Ludwig von Koopa, Supergenius</name>
 			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
 Whenever Ludwig von Koopa enters or attacks, you may discard a card or sacrifice an artifact. If you do, draw a card.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/31.png" num="52">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/31.png" num="78">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -563,7 +563,7 @@ Whenever Ludwig von Koopa enters or attacks, you may discard a card or sacrifice
 			<name>Larry, Mischievous Koopaling</name>
 			<text>When Larry enters, draw two cards, then discard a card.
 Whenever you discard one or more cards, create a 2/2 black Minion creature token with &quot;This token can&apos;t block.&quot; This ability triggers only once each turn.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/32.png" num="51">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/32.png" num="77">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -580,7 +580,7 @@ Whenever you discard one or more cards, create a 2/2 black Minion creature token
 		<card>
 			<name>Wendy O Koopa</name>
 			<text>Whenever Wendy attacks,create a tapped and attacking token that&apos;s a copy of up to one target creature you control except it isn&apos;t legendary. Sacrifice that token at end of combat.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/33.png" num="14">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/33.png" num="26">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -597,7 +597,7 @@ Whenever you discard one or more cards, create a 2/2 black Minion creature token
 		<card>
 			<name>Roy, Dumb Muscle</name>
 			<text>When Roy enters, you may sacrifice a creature. When you do, each opponent sacrifices a creature of their choice. Each opponent who didn&apos;t sacrifice a creature with mana value greater than or equal to the mana value of the creature you sacrificed this way loses 3 life.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/34.png" num="19">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/34.png" num="35">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -615,7 +615,7 @@ Whenever you discard one or more cards, create a 2/2 black Minion creature token
 			<name>Iggy, Loopy Koopaling</name>
 			<text>When Iggy enters, you may discard a card. If you do, Iggy gains haste until end of turn and he deals 2 damage to each opponent.
 Whenever Iggy attacks, put a +1/+1 counter on him if a player discarded a card this turn.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/35.png" num="50">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/35.png" num="76">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -632,7 +632,7 @@ Whenever Iggy attacks, put a +1/+1 counter on him if a player discarded a card t
 		<card>
 			<name>Morton, the Big One</name>
 			<text>When Morton enters, he deals X damage to any target, where X is the greatest amount of damage dealt by a source to a permanent or player this turn.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/36.png" num="31">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/36.png" num="50">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -650,7 +650,7 @@ Whenever Iggy attacks, put a +1/+1 counter on him if a player discarded a card t
 			<name>Lemmy, the Ditz</name>
 			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
 Whenever Lemmy deals 3 or more combat damage to a player, exile the top two cards of your library. Until the end of your next turn, you may play those cards.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/37.png" num="29">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/37.png" num="48">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -669,7 +669,7 @@ Whenever Lemmy deals 3 or more combat damage to a player, exile the top two card
 			<text>Flying, haste
 Whenever a source you control deals damage to you, this creature deals that much damage to target opponent.
 {2}{R}: This creature deals 1 damage to each player.</text>
-			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/38.png" num="21">SMJ</set>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/38.png" num="37">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -687,7 +687,7 @@ Whenever a source you control deals damage to you, this creature deals that much
 			<name>Drill Mario</name>
 			<text>Drill Mario can&apos;t be blocked by creatures with flying.
 Whenever Drill Mario attacks, you may put a land card from your hand onto the battlefield. If you do, return a land you control to its owner&apos;s hand at the beginning of the next end step.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/39.png" num="49">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/39.png" num="74">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -704,7 +704,7 @@ Whenever Drill Mario attacks, you may put a land card from your hand onto the ba
 		<card>
 			<name>It&apos;s-a Me!</name>
 			<text>Reveal cards from the top of your library until you reveal a legendary creature card. Put that card onto the battlefield and the rest on the bottom of your library in a random order. If that creature is a Hero or Noble, it enters with two additional +1/+1 counters on it.</text>
-			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/40.png" num="38">SMJ</set>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/40.png" num="60">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -721,7 +721,7 @@ Whenever Drill Mario attacks, you may put a land card from your hand onto the ba
 			<name>Bouncy Thwimp</name>
 			<text>Haste
 During your turn, this creature has flying.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/41.png" num="22">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/41.png" num="38">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -740,7 +740,7 @@ During your turn, this creature has flying.</text>
 			<text>Flying, trample
 This creature can&apos;t block.
 Whenever this creature attacks, each other attacking creature you control gets +1/+0 and gains trample until end of turn.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/42.png" num="25">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/42.png" num="41">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -757,7 +757,7 @@ Whenever this creature attacks, each other attacking creature you control gets +
 		<card>
 			<name>Cranky Whimps</name>
 			<text>Whenever this creature and another creature you control with trample attack together, this creature gets +2/+0 and gains trample until end of turn.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/43.png" num="24">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/43.png" num="40">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -774,8 +774,8 @@ Whenever this creature attacks, each other attacking creature you control gets +
 		<card>
 			<name>Sumo Bro</name>
 			<text>When this creature enters, each creature with toughness 5 or less can&apos;t block this turn.
-Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/44.png" num="34">SMJ</set>
+{1}{R}, Discard this card: One or two target creatures each with toughness 5 or less can&apos;t block this turn.</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/44.png" num="56">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -792,7 +792,7 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
 		<card>
 			<name>Hammer Bro</name>
 			<text>When this creature enters, create a colorless Equipment artifact token named Hammer with &quot;Enchanted creature gets +2/+0&quot; and equip {2}. When you do, attach up to two target Equipments you control to this creature.</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/45.png" num="27">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/45.png" num="44">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -810,7 +810,7 @@ Basic landcycling {2} ({2}, Discard this card: Search your library for a basic l
 			<name>King K. Rool</name>
 			<text>Ward abilities your opponents control don&apos;t trigger.
 When King K. Rool enters, destroy target creature an opponent controls. That creature&apos;s controller loses 3 life and you gain 3 life.</text>
-			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/46.png" num="17">SMJ</set>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/46.png" num="33">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -828,7 +828,7 @@ When King K. Rool enters, destroy target creature an opponent controls. That cre
 			<name>Mole Tracks</name>
 			<text>Landfall — Whenever a land you control enters, create a 1/1 black Minion creature token with &quot;This token can&apos;t block.&quot;
 Creature tokens you control have &quot;{T}: Add {G}.&quot;</text>
-			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/47.png" num="39">SMJ</set>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/47.png" num="63">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -846,7 +846,7 @@ Creature tokens you control have &quot;{T}: Add {G}.&quot;</text>
 			<text>Start your engines! (If you have no speed, it starts at 1. It increases once on each of your turns when an opponent loses life. Max speed is 4.)
 Attacking Vehicles and Pilots you control have first strike.
 Max Speed — At the beginning of your end step, untap each creature and artifact you control.</text>
-			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/48.png" num="8">SMJ</set>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/48.png" num="11">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -863,7 +863,7 @@ Max Speed — At the beginning of your end step, untap each creature and artifac
 		<card>
 			<name>Monstro Town Gathering</name>
 			<text>Return one or two target creature cards from your graveyard to your hand.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/49.png" num="53">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/49.png" num="80">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -878,8 +878,9 @@ Max Speed — At the beginning of your end step, untap each creature and artifac
 		</card>
 		<card>
 			<name>DK, Banana Slamma</name>
-			<text>Whenever DK enters or attacks, create a Banana token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add {R} or {G}. You gain 2 life.&quot;)</text>
-			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/50.png" num="37">SMJ</set>
+			<text>Trample
+Whenever DK enters or attacks, create a Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)</text>
+			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/50.png" num="59">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -889,7 +890,7 @@ Max Speed — At the beginning of your end step, untap each creature and artifac
 				<cmc>5</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
-				<pt>5/5</pt>
+				<pt>6/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -897,7 +898,7 @@ Max Speed — At the beginning of your end step, untap each creature and artifac
 			<name>Topmaniac, Battlerock King</name>
 			<text>Haste
 Whenever a creature you control with haste attacks, Topmaniac deals 1 damage to target player or planeswalker. If you were dealt damage this way, put a +1/+1 counter on Topmaniac.</text>
-			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/51.png" num="35">SMJ</set>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/51.png" num="57">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -928,7 +929,7 @@ Whenever a creature you control with haste attacks, Topmaniac deals 1 damage to 
 		<card>
 			<name>Overwhelming Display</name>
 			<text>Until end of turn, target creature you control gets +3/+3 and gains trample and &quot;This creature can&apos;t be blocked by more than one creature.&quot;</text>
-			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/53.png" num="40">SMJ</set>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/53.png" num="64">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -943,8 +944,8 @@ Whenever a creature you control with haste attacks, Topmaniac deals 1 damage to 
 		</card>
 		<card>
 			<name>Banandium Motherlode</name>
-			<text>Look at the top six cards of your library. You may reveal a creature or land card from among them and put it into your hand. Put the rest on the bottom of your library in any order. If you revealed an Ape or Monkey card this way, create a tapped Banana token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add {R} or {G}. You gain 2 life.&quot;)</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/54.png" num="36">SMJ</set>
+			<text>Look at the top six cards of your library. You may reveal a creature or land card from among them and put it into your hand. Put the rest on the bottom of your library in any order. If you revealed an Ape or Monkey card this way, create a tapped Treasure token.</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/54.png" num="58">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -961,7 +962,7 @@ Whenever a creature you control with haste attacks, Topmaniac deals 1 damage to 
 			<name>Gold Koopa Freerunner</name>
 			<text>Haste
 Whenever one or more creatures you control that entered this turn deal combat damage to a player, create a Treasure token and exile the top card of that player&apos;s library. Until your next combat, you may cast that card.</text>
-			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/55.png" num="26">SMJ</set>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/55.png" num="43">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -979,7 +980,7 @@ Whenever one or more creatures you control that entered this turn deal combat da
 			<name>Roving Racer</name>
 			<text>Haste
 Sacrifice this creature: Another target creature gains haste until end of turn.</text>
-			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/56.png" num="33">SMJ</set>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/56.png" num="54">SMJ</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -990,6 +991,536 @@ Sacrifice this creature: Another target creature gains haste until end of turn.<
 				<colors>R</colors>
 				<coloridentity>R</coloridentity>
 				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Goombella, Tattle Teller</name>
+			<text>Vigilance
+Whenever you attack with exactly two creatures, surveil 2, then draw a card. (To surveil 2, look at the top two cards of your library, then put any number of them into your graveyard and the rest on top of your library in any order.)</text>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/57.png" num="75">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Fungus Scout Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2W/U</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vivian, Shadowy Ally</name>
+			<text>Whenever you attack with exactly two creatures, they get +1/+0 and gain &quot;When this creature dies, return it to the battlefield tapped under its owner&apos;s control&quot; until end of turn.</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/58.png" num="82">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Shade Warlock Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>3W/B</manacost>
+				<cmc>4</cmc>
+				<colors>WB</colors>
+				<coloridentity>WB</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Admiral Bobbery</name>
+			<text>Flash
+When Bobbery enters, he deals 6 damage to target attacking or blocking creature.</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/59.png" num="73">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Construct Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>4R/W</manacost>
+				<cmc>5</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Yoshi Kid, the Scrappy</name>
+			<text>Whenever you attack with exactly two creatures, untap them. You gain 1 life.</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/60.png" num="83">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Dinosaur Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>G/W</manacost>
+				<cmc>1</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Madame Flurry</name>
+			<text>Flying
+When Madame Flurry enters or leaves the battlefield, airweave up to one other target nonland permanent. (Exile it. While it&apos;s exiled, its owner may cast it for 2 rather than its mana cost.)</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/61.png" num="79">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature – Elemental Hero</type>
+				<maintype>Hero</maintype>
+				<manacost>3W/UW/U</manacost>
+				<cmc>5</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Paper Mario</name>
+			<text>Whenever you attack with exactly two creatures, they gain first strike until end of turn. Then if you control six or more creatures, those attacking creatures gain double strike until end of turn.</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/62.png" num="81">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Hero</type>
+				<maintype>Creature</maintype>
+				<manacost>2R/W</manacost>
+				<cmc>3</cmc>
+				<colors>WR</colors>
+				<coloridentity>WR</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name></name>
+			<text></text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/63.png" num="1">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type></type>
+				<maintype></maintype>
+				<manacost></manacost>
+				<cmc>0</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Rawk Hawk, Golden Grandstander</name>
+			<text>Trample, haste
+Other Athletes and Warriors you control have trample and haste.
+Whenever a creature you control deals combat damage to a player, create that many Treasure tokens.</text>
+			<set rarity="mythic" picurl="https://Curio36.github.io/sets/SMJ-files/img/64.png" num="53">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Bird Athlete Warrior</type>
+				<maintype>Creature</maintype>
+				<manacost>5RR</manacost>
+				<cmc>7</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Rock Paper Wizardry</name>
+			<text>You and target player each draw a card, then simultaneously reveal a card from your hand. If you revealed a creature card and that player revealed a noncreature permanent card, you draw three cards. The same is true if you revealed a noncreature permanent card and that player revealed an instant or sorcery card or if you revealed an instant or sorcery card and that player revealed a creature card. Otherwise, you and that player each draw a card.</text>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/65.png" num="23">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Rock Paper Wizardry</name>
+			<text>Clash with target opponent. If you win the clash, draw three cards. Otherwise you and that player each draw two cards. (Each clashing player reveals the top card of their library, then puts that card on the top or bottom. A player wins if their card had a higher mana value.)</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/66.png" num="24">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Volbonan Stew-Tenders</name>
+			<text>Lifelink (Damage dealt by this this creature also causes you to gain that much life.)</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/67.png" num="14">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Chef</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Courteous Bonneter</name>
+			<text>Bestow {2}{W} (If you cast this card for its bestow cost, it&apos;s an Aura spell with enchant creature. It becomes a creature again if it&apos;s not attached.)
+Enchanted creature gets +1/+2.</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/68.png" num="4">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment Creature — Spirit Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>W</manacost>
+				<cmc>1</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Jolly Tostarenans</name>
+			<text>Menace (This creature can&apos;t be blocked except by two or more creatures.)
+Whenever this creature attacks, you draw a card and lose 1 life.</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/69.png" num="32">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Skeleton Citizen Bard</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Glamorous Lochlady</name>
+			<text>When this creature enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+{1}{U}, Discard this card: Surveil 1, then draw a card.</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/70.png" num="19">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Merfolk Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>New Donk Crazy Cap Reps</name>
+			<text>When this creature enters, create a Treasure token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)
+{2}{R}, Discard a card: Draw a card.</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/71.png" num="51">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Merchant</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Intrusive Waddlewing</name>
+			<text>Flash
+Flying, lifelink</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/72.png" num="8">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Squirrel Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Kingfin, Bonefin Ruler</name>
+			<text>Ward {4} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {4}.)
+Whenever you cast a Noble spell or a noncreature spell, create two 1/1 black Minion creature tokens with &quot;This token can&apos;t block.&quot;</text>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/73.png" num="21">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Shark Skeleton Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>6/6</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Frenzied Bonefins</name>
+			<text>When this creature enters, choose up to one other target creature. That creature&apos;s owner puts it on the top or bottom of their library.</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/74.png" num="17">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Shark Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>3UU</manacost>
+				<cmc>5</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Fish Bone</name>
+			<text>When this creature enters or dies, target player mills three cards.</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/75.png" num="16">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Fish Skeleton Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>1U</manacost>
+				<cmc>2</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Greaper</name>
+			<text>This creature can&apos;t block.
+Undying (When this creature dies, if it had no +1/+1 counters on it, return it to the battlefield under its owner&apos;s control with a +1/+1 counter on it.)
+Expendable 1 (When this creature dies, create a 1/1 black Minion creature token with &quot;This token can&apos;t block.&quot;)</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/76.png" num="31">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Spirit Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>3B</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shiverian Racer</name>
+			<text>Trample, haste
+Basic landcycling {2} ({2}, Discard this card: Search your library for a basic land card, reveal it, put it into your hand, then shuffle.)</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/77.png" num="55">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Seal Athlete</type>
+				<maintype>Creature</maintype>
+				<manacost>4RR</manacost>
+				<cmc>6</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Beach-Lounging Bubblainian</name>
+			<text>Vigilance
+When this creature enters, draw a card.</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/78.png" num="15">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Snail Citizen</type>
+				<maintype>Creature</maintype>
+				<manacost>3U</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>King Kaliente</name>
+			<text>Ward—Pay 4 life (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays 4 life.)
+Whenever you attack a player, King Kaliente deals damage to that player equal to the greatest power among other creatures attacking them.</text>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/79.png" num="47">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Octopus Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>5RR</manacost>
+				<cmc>7</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>7/7</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Sorbetti, Freeze Flake Fiend</name>
+			<text>Vigilance
+Whenever you, a permanent you control, or a card you own that&apos;s not on the battlefield become the target of a spell, put a stun counter on target nonland permanent you don&apos;t control.</text>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/80.png" num="25">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elemental Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Major Burrows, Mining Command</name>
+			<text>Trample
+Landfall — Whenever a land you control enters, put two +1/+1 counters on Major Burrows. If this is the second time this ability resolved this turn, draw a card.</text>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/81.png" num="61">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Mole Soldier Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>4G</manacost>
+				<cmc>5</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Bone Rattler</name>
+			<text>Flash
+Menace
+When this Vehicle enters, exile up to one target creature that was dealt damage this turn.
+Crew 2 (Tap any number of creatures you control with total power 2 or more: This Vehicle becomes an artifact creature until end of turn.)</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/82.png" num="27">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/3</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Bouldergeist, the Rough-Hewn</name>
+			<text>Menace
+Whenever you create a creature token or a creature token you control dies, each opponent loses 2 life.</text>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/83.png" num="29">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Elemental Spirit Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>3BB</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>King Ka-thunk</name>
+			<text>Trample
+When King Ka-thunk enters, destroy any number of artifacts with different mana values. Then King Ka-thunk deals damage to each opponent equal to twice the number of artifacts you controlled that were destroyed this way.</text>
+			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMJ-files/img/84.png" num="46">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Artifact Creature — Wall Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>3RR</manacost>
+				<cmc>5</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>5/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Racetrack Dino</name>
+			<text>Reach
+Whenever this creature blocks a Vehicle or a creature with flying, this creature gets +1/+0 until end of turn.</text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/SMJ-files/img/85.png" num="65">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Dinosaur</type>
+				<maintype>Creature</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Desert Hills Batadon</name>
+			<text>Flying
+Whenever a source you control deals damage to you, this creature gets +3/+0 until end of turn.</text>
+			<set rarity="uncommon" picurl="https://Curio36.github.io/sets/SMJ-files/img/86.png" num="42">SMJ</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Elemental Minion</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>1/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
