@@ -1,0 +1,479 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Mansion's Well Bottom",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Urza's Mine",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/0.png"
+			}
+		},
+		{
+			"name": "Mansion's Balcony",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Urza's Tower",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/1.png"
+			}
+		},
+		{
+			"name": "Mansion's Breaker Room",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land — Urza's Power-Plant",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/2.png"
+			}
+		},
+		{
+			"name": "King Boo's Bowser Suit",
+			"rarity": "mythic",
+			"mana_cost": "{5}{C}{C}",
+			"type": "Creature — Eldrazi",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/3.png"
+			}
+		},
+		{
+			"name": "GameBoy Horror",
+			"rarity": "rare",
+			"mana_cost": "{1}",
+			"type": "Artifact",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/4.png"
+			}
+		},
+		{
+			"name": "Luigi's Mansion",
+			"rarity": "mythic",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/5.png"
+			}
+		},
+		{
+			"name": "Mansion's Secret Altar",
+			"rarity": "mythic",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/6.png"
+			}
+		},
+		{
+			"name": "Plessie, Party Mount",
+			"rarity": "common",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Legendary Creature — God",
+			"collector_number": "20",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://Curio36.github.io/sets/SLD-files/img/7_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/7_front.png"
+			}
+		},
+		{
+			"name": "Yoshi, Hero's Steed",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Horse",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/9.png"
+			}
+		},
+		{
+			"name": "Poochy, Persistent Hound",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Legendary Creature — Wolf Beast",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/10.png"
+			}
+		},
+		{
+			"name": "Talkatoo, Hint Parrot",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Legendary Creature — Bird",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/11.png"
+			}
+		},
+		{
+			"name": "Polterkitty, Precious Pest",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Creature — Nightmare Cat",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/12.png"
+			}
+		},
+		{
+			"name": "Birdo, Subcon Miniboss",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Elemental Lizard",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/13.png"
+			}
+		},
+		{
+			"name": "First-Capture Frog",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Halfling Citizen",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/14.png"
+			}
+		},
+		{
+			"name": "Knucklotec",
+			"rarity": "mythic",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Legendary Snow Creature — Yeti",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/15.png"
+			}
+		},
+		{
+			"name": "Cookatiel",
+			"rarity": "mythic",
+			"mana_cost": "{5}{W}{W}",
+			"type": "Creature — Bird",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/16.png"
+			}
+		},
+		{
+			"name": "Ruined Dragon",
+			"rarity": "mythic",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Creature — Dragon",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/17.png"
+			}
+		},
+		{
+			"name": "Mollusque-Lanceur",
+			"rarity": "mythic",
+			"mana_cost": "{3}{U}{B}",
+			"type": "Legendary Creature — Octopus Rogue",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/18.png"
+			}
+		},
+		{
+			"name": "Mechawiggler",
+			"rarity": "mythic",
+			"mana_cost": "{6}",
+			"type": "Artfact Creature — Phyrexian Wurm",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/19.png"
+			}
+		},
+		{
+			"name": "Torkdrift",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/20.png"
+			}
+		},
+		{
+			"name": "Traditional Festival DK",
+			"rarity": "mythic",
+			"mana_cost": "{3}{G}{G}{G}",
+			"type": "Legendary Creature — Ape",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/21.png"
+			}
+		},
+		{
+			"name": "Mario Finale",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{R}",
+			"type": "Instant",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/22.png"
+			}
+		},
+		{
+			"name": "Grand Star",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/23.png"
+			}
+		},
+		{
+			"name": "Giga Bowser Punch",
+			"rarity": "mythic",
+			"mana_cost": "{B}{B}",
+			"type": "Instant",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/24.png"
+			}
+		},
+		{
+			"name": "Peach Blossom",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/25.png"
+			}
+		},
+		{
+			"name": "Poltergust G-00",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/26.png"
+			}
+		},
+		{
+			"name": "Yoshi Stampede",
+			"rarity": "mythic",
+			"mana_cost": "{6}{G}{G}",
+			"type": "Sorcery",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/27.png"
+			}
+		},
+		{
+			"name": "Jungle Rush",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}",
+			"type": "Instant",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/28.png"
+			}
+		},
+		{
+			"name": "Wonder Ludwig",
+			"rarity": "mythic",
+			"mana_cost": "{W}{U}{B}{R}{G}",
+			"type": "Legendary Creature — Turtle Mutant Ninja",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/29.png"
+			}
+		},
+		{
+			"name": "Wonder Iggy",
+			"rarity": "mythic",
+			"mana_cost": "{3}{G}",
+			"type": "Legendary Creature — Turtle Mutant Ninja",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/30.png"
+			}
+		},
+		{
+			"name": "Wonder Lemmy",
+			"rarity": "mythic",
+			"mana_cost": "{5}{R/G}{R/G}",
+			"type": "Legendary Creature — Turtle Mutant Ninja",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/31.png"
+			}
+		},
+		{
+			"name": "Wonder Larry",
+			"rarity": "mythic",
+			"mana_cost": "{3}{U}",
+			"type": "Legendary Creature — Turtle Ninja",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/32.png"
+			}
+		},
+		{
+			"name": "Wonder Wendy",
+			"rarity": "mythic",
+			"mana_cost": "{10}{G}",
+			"type": "Legendary Creature — Crocodile Elk Turtle",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/33.png"
+			}
+		},
+		{
+			"name": "Wonder Morton",
+			"rarity": "mythic",
+			"mana_cost": "{4}{R}{R}",
+			"type": "Legendary Creature — Dinosaur Turtle",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/34.png"
+			}
+		},
+		{
+			"name": "Wonder Roy",
+			"rarity": "mythic",
+			"mana_cost": "{6}{B}{B}",
+			"type": "Legendary Creature — Zombie Turtle",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SLD-files/img/35.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Mansion's Well Bottom
+	2 Mansion's Balcony
+	2 Mansion's Breaker Room
+	1 King Boo's Bowser Suit
+	2 GameBoy Horror
+	1 Luigi's Mansion
+	1 Mansion's Secret Altar
+	1 Knucklotec
+	1 Cookatiel
+	1 Ruined Dragon
+	1 Mollusque-Lanceur
+	1 Mechawiggler
+	1 Torkdrift
+	1 Traditional Festival DK
+	1 Mario Finale
+	1 Grand Star
+	1 Giga Bowser Punch
+	1 Peach Blossom
+	1 Poltergust G-00
+	1 Yoshi Stampede
+	1 Jungle Rush
+	1 Wonder Ludwig
+	1 Wonder Iggy
+	1 Wonder Lemmy
+	1 Wonder Larry
+	1 Wonder Wendy
+	1 Wonder Morton
+	1 Wonder Roy
+[uncommon(3)]
+[common(6)]
+	8 Plessie, Party Mount
+	8 Yoshi, Hero's Steed
+	8 Poochy, Persistent Hound
+	8 Talkatoo, Hint Parrot
+	8 Polterkitty, Precious Pest
+	8 Birdo, Subcon Miniboss
+	8 First-Capture Frog
+[common | masterpiece(1)]
+	8 Plessie, Party Mount
+	8 Yoshi, Hero's Steed
+	8 Poochy, Persistent Hound
+	8 Talkatoo, Hint Parrot
+	8 Polterkitty, Precious Pest
+	8 Birdo, Subcon Miniboss
+	8 First-Capture Frog
+[foil(1)]
+	2 Mansion's Well Bottom
+	2 Mansion's Balcony
+	2 Mansion's Breaker Room
+	1 King Boo's Bowser Suit
+	2 GameBoy Horror
+	1 Luigi's Mansion
+	1 Mansion's Secret Altar
+	12 Plessie, Party Mount
+	12 Yoshi, Hero's Steed
+	12 Poochy, Persistent Hound
+	12 Talkatoo, Hint Parrot
+	12 Polterkitty, Precious Pest
+	12 Birdo, Subcon Miniboss
+	12 First-Capture Frog
+	1 Knucklotec
+	1 Cookatiel
+	1 Ruined Dragon
+	1 Mollusque-Lanceur
+	1 Mechawiggler
+	1 Torkdrift
+	1 Traditional Festival DK
+	1 Mario Finale
+	1 Grand Star
+	1 Giga Bowser Punch
+	1 Peach Blossom
+	1 Poltergust G-00
+	1 Yoshi Stampede
+	1 Jungle Rush
+	1 Wonder Ludwig
+	1 Wonder Iggy
+	1 Wonder Lemmy
+	1 Wonder Larry
+	1 Wonder Wendy
+	1 Wonder Morton
+	1 Wonder Roy
+[wildcard(1)]
+	7 Mansion's Well Bottom
+	7 Mansion's Balcony
+	7 Mansion's Breaker Room
+	4 King Boo's Bowser Suit
+	7 GameBoy Horror
+	4 Luigi's Mansion
+	4 Mansion's Secret Altar
+	6 Plessie, Party Mount
+	6 Yoshi, Hero's Steed
+	6 Poochy, Persistent Hound
+	6 Talkatoo, Hint Parrot
+	6 Polterkitty, Precious Pest
+	6 Birdo, Subcon Miniboss
+	6 First-Capture Frog
+	4 Knucklotec
+	4 Cookatiel
+	4 Ruined Dragon
+	4 Mollusque-Lanceur
+	4 Mechawiggler
+	4 Torkdrift
+	4 Traditional Festival DK
+	4 Mario Finale
+	4 Grand Star
+	4 Giga Bowser Punch
+	4 Peach Blossom
+	4 Poltergust G-00
+	4 Yoshi Stampede
+	4 Jungle Rush
+	4 Wonder Ludwig
+	4 Wonder Iggy
+	4 Wonder Lemmy
+	4 Wonder Larry
+	4 Wonder Wendy
+	4 Wonder Morton
+	4 Wonder Roy
