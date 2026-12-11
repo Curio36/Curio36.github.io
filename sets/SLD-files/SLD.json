@@ -185,7 +185,7 @@
             "alias2": "The Prismatic Bridge",
             "rules_text3": "",
             "rotated": false,
-            "notes": "!group AMK\n!sort 07\n"
+            "notes": "!group AMK\n!sort 07\n!group AMK\n!sort 08"
         },
         {
             "card_name": "Yoshi, Hero's Steed",
@@ -332,7 +332,7 @@
             "alias": "Isu the Abominable",
             "position": "15",
             "rotated": false,
-            "notes": "!group OBR\n!sort 2"
+            "notes": "!group OBR\n!sort 02"
         },
         {
             "card_name": "Cookatiel",
@@ -755,5 +755,5 @@
             "notes": "!group KCI\n!sort 02"
         }
     ],
-    "version": 1
+    "version": 2
 }

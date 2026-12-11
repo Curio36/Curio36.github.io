@@ -8,6 +8,14 @@
         "position": "16"
     },
     {
+        "card_name": "Knucklotec",
+        "number": 7,
+        "shape": "normal",
+        "set": "SLD",
+        "rotated": false,
+        "position": "15"
+    },
+    {
         "card_name": "Ruined Dragon",
         "number": 16,
         "shape": "normal",
@@ -46,14 +54,6 @@
         "set": "SLD",
         "rotated": false,
         "position": "19"
-    },
-    {
-        "card_name": "Knucklotec",
-        "number": 7,
-        "shape": "normal",
-        "set": "SLD",
-        "rotated": false,
-        "position": "15"
     },
     {
         "card_name": "e"
