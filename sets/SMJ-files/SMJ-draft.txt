@@ -25,7 +25,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{B}",
 			"type": "Legendary Creature — Spirit Hero",
-			"collector_number": "28",
+			"collector_number": "31",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/2.png"
 			}
@@ -35,7 +35,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{G}",
 			"type": "Artifact — Food",
-			"collector_number": "66",
+			"collector_number": "74",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/3.png"
 			}
@@ -55,7 +55,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{G}{G}",
 			"type": "Legendary Creature — Human Citizen",
-			"collector_number": "62",
+			"collector_number": "69",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/5.png"
 			}
@@ -65,7 +65,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{W}{U}{B}{R}{G}",
 			"type": "Legendary Creature — Human Star Hero",
-			"collector_number": "67",
+			"collector_number": "75",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/6.png"
 			}
@@ -115,7 +115,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B}",
 			"type": "Creature — Turtle Dragon Minion",
-			"collector_number": "34",
+			"collector_number": "37",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/11.png"
 			}
@@ -125,7 +125,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{1}{R}",
 			"type": "Legendary Creature — Human Noble",
-			"collector_number": "52",
+			"collector_number": "56",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/12.png"
 			}
@@ -165,7 +165,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{R}{R}",
 			"type": "Legendary Creature — Human Clown Hero",
-			"collector_number": "39",
+			"collector_number": "42",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/16.png"
 			}
@@ -175,7 +175,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "72",
+			"collector_number": "91",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/17.png"
 			}
@@ -185,7 +185,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "68",
+			"collector_number": "87",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/18.png"
 			}
@@ -195,7 +195,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "69",
+			"collector_number": "88",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/19.png"
 			}
@@ -205,7 +205,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "70",
+			"collector_number": "89",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/20.png"
 			}
@@ -215,7 +215,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "71",
+			"collector_number": "90",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/21.png"
 			}
@@ -225,7 +225,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{R}{R}",
 			"type": "Legendary Creature — Human Pilot",
-			"collector_number": "49",
+			"collector_number": "53",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/22.png"
 			}
@@ -245,7 +245,7 @@
 			"rarity": "rare",
 			"mana_cost": "{6}{B}{B}",
 			"type": "Legendary Creature — Skeleton Dragon Minion",
-			"collector_number": "30",
+			"collector_number": "33",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/24.png"
 			}
@@ -285,7 +285,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{U}",
 			"type": "Legendary Creature — Rabbit Minion",
-			"collector_number": "22",
+			"collector_number": "23",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/28.png"
 			}
@@ -295,7 +295,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}",
 			"type": "Legendary Creature — Rabbit Minion",
-			"collector_number": "45",
+			"collector_number": "49",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/29.png"
 			}
@@ -305,7 +305,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{B}",
 			"type": "Legendary Creature — Rabbit Minion",
-			"collector_number": "36",
+			"collector_number": "39",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/30.png"
 			}
@@ -315,7 +315,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{U/R}",
 			"type": "Legendary Creature — Turtle Minion Bard",
-			"collector_number": "78",
+			"collector_number": "81",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/31.png"
 			}
@@ -325,7 +325,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{U/B}",
 			"type": "Legendary Creature — Turtle Minion",
-			"collector_number": "77",
+			"collector_number": "80",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/32.png"
 			}
@@ -335,7 +335,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{U}{U}",
 			"type": "Legendary Creature — Turtle Minion",
-			"collector_number": "26",
+			"collector_number": "27",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/33.png"
 			}
@@ -345,7 +345,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{B}",
 			"type": "Legendary Creature — Turtle Minion",
-			"collector_number": "35",
+			"collector_number": "38",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/34.png"
 			}
@@ -355,7 +355,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{B/R}",
 			"type": "Legendary Creature — Turtle Minion",
-			"collector_number": "76",
+			"collector_number": "79",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/35.png"
 			}
@@ -365,7 +365,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{R}",
 			"type": "Legendary Creature — Turtle Minion",
-			"collector_number": "50",
+			"collector_number": "54",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/36.png"
 			}
@@ -375,7 +375,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{R}",
 			"type": "Legendary Creature — Turtle Minion",
-			"collector_number": "48",
+			"collector_number": "52",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/37.png"
 			}
@@ -385,7 +385,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{R}{R}",
 			"type": "Creature — Star Minion",
-			"collector_number": "37",
+			"collector_number": "40",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/38.png"
 			}
@@ -395,7 +395,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{R/G}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "74",
+			"collector_number": "77",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/39.png"
 			}
@@ -405,7 +405,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{G}{G}",
 			"type": "Sorcery",
-			"collector_number": "60",
+			"collector_number": "67",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/40.png"
 			}
@@ -415,7 +415,7 @@
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Artifact Creature — Wall Minion",
-			"collector_number": "38",
+			"collector_number": "41",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/41.png"
 			}
@@ -425,7 +425,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Artifact Creature — Wall Minion",
-			"collector_number": "41",
+			"collector_number": "45",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/42.png"
 			}
@@ -435,7 +435,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Artifact Creature — Wall Minion",
-			"collector_number": "40",
+			"collector_number": "44",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/43.png"
 			}
@@ -445,7 +445,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{R}{R}",
 			"type": "Creature — Turtle Athlete Minion",
-			"collector_number": "56",
+			"collector_number": "60",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/44.png"
 			}
@@ -455,7 +455,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Turtle Warrior Minion",
-			"collector_number": "44",
+			"collector_number": "48",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/45.png"
 			}
@@ -465,7 +465,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{B}{B}",
 			"type": "Legendary Creature — Crocodile Noble",
-			"collector_number": "33",
+			"collector_number": "36",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/46.png"
 			}
@@ -475,7 +475,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{G}",
 			"type": "Enchantment",
-			"collector_number": "63",
+			"collector_number": "70",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/47.png"
 			}
@@ -495,7 +495,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{B/G}",
 			"type": "Instant",
-			"collector_number": "80",
+			"collector_number": "83",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/49.png"
 			}
@@ -505,7 +505,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{3}{G}{G}",
 			"type": "Legendary Creature — Ape Hero",
-			"collector_number": "59",
+			"collector_number": "65",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/50.png"
 			}
@@ -515,7 +515,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{R}{R}",
 			"type": "Legendary Artifact Creature — Construct Noble",
-			"collector_number": "57",
+			"collector_number": "61",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/51.png"
 			}
@@ -535,7 +535,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}",
 			"type": "Sorcery",
-			"collector_number": "64",
+			"collector_number": "71",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/53.png"
 			}
@@ -545,7 +545,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Sorcery",
-			"collector_number": "58",
+			"collector_number": "63",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/54.png"
 			}
@@ -555,7 +555,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Turtle Athlete",
-			"collector_number": "43",
+			"collector_number": "47",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/55.png"
 			}
@@ -565,7 +565,7 @@
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Creature — Turtle Athlete",
-			"collector_number": "54",
+			"collector_number": "58",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/56.png"
 			}
@@ -575,7 +575,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{W/U}",
 			"type": "Legendary Creature — Fungus Scout Hero",
-			"collector_number": "75",
+			"collector_number": "78",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/57.png"
 			}
@@ -585,7 +585,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{W/B}",
 			"type": "Legendary Creature — Shade Warlock Hero",
-			"collector_number": "82",
+			"collector_number": "85",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/58.png"
 			}
@@ -595,7 +595,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{4}{R/W}",
 			"type": "Legendary Artifact Creature — Construct Hero",
-			"collector_number": "73",
+			"collector_number": "76",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/59.png"
 			}
@@ -605,7 +605,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{G/W}",
 			"type": "Legendary Creature — Dinosaur Hero",
-			"collector_number": "83",
+			"collector_number": "86",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/60.png"
 			}
@@ -615,7 +615,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{W/U}{W/U}",
 			"type": "Legendary Creature – Elemental Hero",
-			"collector_number": "79",
+			"collector_number": "82",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/61.png"
 			}
@@ -625,7 +625,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R/W}",
 			"type": "Legendary Creature — Human Hero",
-			"collector_number": "81",
+			"collector_number": "84",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/62.png"
 			}
@@ -645,7 +645,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{5}{R}{R}",
 			"type": "Legendary Creature — Bird Athlete Warrior",
-			"collector_number": "53",
+			"collector_number": "57",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/64.png"
 			}
@@ -655,7 +655,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{U}{U}",
 			"type": "Sorcery",
-			"collector_number": "23",
+			"collector_number": "25",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/65.png"
 			}
@@ -695,7 +695,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{B}",
 			"type": "Creature — Skeleton Citizen Bard",
-			"collector_number": "32",
+			"collector_number": "35",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/69.png"
 			}
@@ -715,7 +715,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Human Merchant",
-			"collector_number": "51",
+			"collector_number": "55",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/71.png"
 			}
@@ -765,7 +765,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{3}{B}",
 			"type": "Creature — Spirit Minion",
-			"collector_number": "31",
+			"collector_number": "34",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/76.png"
 			}
@@ -775,7 +775,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{R}{R}",
 			"type": "Creature — Seal Athlete",
-			"collector_number": "55",
+			"collector_number": "59",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/77.png"
 			}
@@ -795,7 +795,7 @@
 			"rarity": "rare",
 			"mana_cost": "{5}{R}{R}",
 			"type": "Legendary Creature — Octopus Noble",
-			"collector_number": "47",
+			"collector_number": "51",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/79.png"
 			}
@@ -805,7 +805,7 @@
 			"rarity": "rare",
 			"mana_cost": "{2}{U}{U}",
 			"type": "Legendary Creature — Elemental Minion",
-			"collector_number": "25",
+			"collector_number": "26",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/80.png"
 			}
@@ -815,7 +815,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{G}",
 			"type": "Legendary Creature — Mole Soldier Minion",
-			"collector_number": "61",
+			"collector_number": "68",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/81.png"
 			}
@@ -825,7 +825,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{B}",
 			"type": "Artifact — Vehicle",
-			"collector_number": "27",
+			"collector_number": "29",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/82.png"
 			}
@@ -835,7 +835,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{B}{B}",
 			"type": "Legendary Creature — Elemental Spirit Minion",
-			"collector_number": "29",
+			"collector_number": "32",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/83.png"
 			}
@@ -845,7 +845,7 @@
 			"rarity": "rare",
 			"mana_cost": "{3}{R}{R}",
 			"type": "Legendary Artifact Creature — Wall Noble",
-			"collector_number": "46",
+			"collector_number": "50",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/84.png"
 			}
@@ -855,7 +855,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{G}",
 			"type": "Creature — Dinosaur",
-			"collector_number": "65",
+			"collector_number": "73",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/85.png"
 			}
@@ -865,9 +865,89 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Elemental Minion",
-			"collector_number": "42",
+			"collector_number": "46",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/SMJ-files/img/86.png"
+			}
+		},
+		{
+			"name": "Petey, Imposing Piranha",
+			"rarity": "rare",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Legendary Creature — Plant Minion",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SMJ-files/img/87.png"
+			}
+		},
+		{
+			"name": "Lubba, Starship Mario Captain",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Enchantment Creature — Star Pilot",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SMJ-files/img/88.png"
+			}
+		},
+		{
+			"name": "Ant Troopers",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Insect Minion",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SMJ-files/img/89.png"
+			}
+		},
+		{
+			"name": "Big Ant Trooper",
+			"rarity": "common",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Creature — Insect Minion",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SMJ-files/img/90.png"
+			}
+		},
+		{
+			"name": "Horned Ant Trooper",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Insect Minion",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SMJ-files/img/91.png"
+			}
+		},
+		{
+			"name": "Conkdor",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Bird Minion",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SMJ-files/img/92.png"
+			}
+		},
+		{
+			"name": "Bony Beetle",
+			"rarity": "uncommon",
+			"mana_cost": "{B}",
+			"type": "Creature — Turtle Skeleton Minion",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SMJ-files/img/93.png"
+			}
+		},
+		{
+			"name": "Bone Goombas",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Skeleton Fungus Minion",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/SMJ-files/img/94.png"
 			}
 		}
 	]
@@ -896,6 +976,8 @@
 	2 Major Burrows, Mining Command
 	2 Bouldergeist, the Rough-Hewn
 	2 King Ka-thunk
+	2 Petey, Imposing Piranha
+	2 Lubba, Starship Mario Captain
 [uncommon(3)]
 	4 Tuxedo Mario
 	4 Invisible Mario
@@ -927,6 +1009,8 @@
 	4 Greaper
 	4 Bone Rattler
 	4 Desert Hills Batadon
+	4 Horned Ant Trooper
+	4 Bony Beetle
 [common(6)]
 	8 Runaway Watermelon
 	8 Gelato Cataquacks
@@ -962,6 +1046,10 @@
 	8 Shiverian Racer
 	8 Beach-Lounging Bubblainian
 	8 Racetrack Dino
+	8 Ant Troopers
+	8 Big Ant Trooper
+	8 Conkdor
+	8 Bone Goombas
 [common | masterpiece(1)]
 	8 Runaway Watermelon
 	8 Gelato Cataquacks
@@ -997,6 +1085,10 @@
 	8 Shiverian Racer
 	8 Beach-Lounging Bubblainian
 	8 Racetrack Dino
+	8 Ant Troopers
+	8 Big Ant Trooper
+	8 Conkdor
+	8 Bone Goombas
 [foil(1)]
 	6 Tuxedo Mario
 	6 Invisible Mario
@@ -1085,6 +1177,14 @@
 	2 King Ka-thunk
 	12 Racetrack Dino
 	6 Desert Hills Batadon
+	2 Petey, Imposing Piranha
+	2 Lubba, Starship Mario Captain
+	12 Ant Troopers
+	12 Big Ant Trooper
+	6 Horned Ant Trooper
+	12 Conkdor
+	6 Bony Beetle
+	12 Bone Goombas
 [wildcard(1)]
 	15 Tuxedo Mario
 	15 Invisible Mario
@@ -1173,3 +1273,11 @@
 	7 King Ka-thunk
 	6 Racetrack Dino
 	15 Desert Hills Batadon
+	7 Petey, Imposing Piranha
+	7 Lubba, Starship Mario Captain
+	6 Ant Troopers
+	6 Big Ant Trooper
+	15 Horned Ant Trooper
+	6 Conkdor
+	15 Bony Beetle
+	6 Bone Goombas

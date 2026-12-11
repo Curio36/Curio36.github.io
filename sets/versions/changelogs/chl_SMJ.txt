@@ -1,4 +1,37 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Petey, Imposing Piranha added.
+Lubba, Starship Mario Captain added.
+Ant Troopers added.
+Big Ant Trooper added.
+Horned Ant Trooper added.
+Conkdor added.
+Bony Beetle added.
+Bone Goombas added.
+
+
+
+type: Legendary Creature — Human Hero => 
+cost: {1}{W} => 
+rules_text: Vigilance
+Whenever an enchantment you control enters, you gain 1 life and scry 1. => 
+pt: 2/3 => 
+
+
+type: Legendary Creature — Human Hero => 
+cost: {1}{W} => 
+rules_text: Vigilance
+Whenever an enchantment you control enters, you gain 1 life and scry 1. => 
+pt: 2/3 => 
+
+King Ka-thunk
+rules_text: Trample
+When King Ka-thunk enters, destroy any number of artifacts with different mana values. Then King Ka-thunk deals damage to each opponent equal to twice the number of artifacts you controlled that were destroyed this way. => Trample
+When King Ka-thunk enters, destroy any number of target artifacts with different mana values. Then King Ka-thunk deals damage to each opponent equal to twice the number of artifacts you controlled that were destroyed this way.
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.
