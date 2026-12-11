@@ -1,242 +1,11 @@
 ﻿[
     {
-        "card_name": "Be Kind, Rewind",
-        "number": 1,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "5"
-    },
-    {
-        "card_name": "Domesticated Shipbreaker",
-        "number": 3,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "17"
-    },
-    {
-        "card_name": "Harsh Director",
-        "number": 5,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "18"
-    },
-    {
-        "card_name": "Negatives Cutter",
-        "number": 7,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "21"
-    },
-    {
-        "card_name": "Set Teardown",
-        "number": 9,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "15"
-    },
-    {
-        "card_name": "Dotty Ablis, Beloved Actress",
-        "number": 2,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "7"
-    },
-    {
-        "card_name": "Toki, Script Archivist",
-        "number": 4,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "10"
-    },
-    {
-        "card_name": "Returned Thespian",
-        "number": 6,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "22"
-    },
-    {
-        "card_name": "Powerful Soliloquy",
-        "number": 8,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "11"
-    },
-    {
-        "card_name": "Union Meeting",
-        "number": 10,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "16"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    "a->gold",
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "Reba, Dancing Bear",
-        "number": 17,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "9"
-    },
-    {
-        "card_name": "An Adventure With Friends",
-        "number": 11,
-        "shape": "saga",
-        "set": "FLC",
-        "rotated": false,
-        "position": "4"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "A Rubblebelt Romance",
-        "number": 18,
-        "shape": "saga",
-        "set": "FLC",
-        "rotated": false,
-        "position": "13"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "Tragedies on Rose Street",
-        "number": 20,
-        "shape": "saga",
-        "set": "FLC",
-        "rotated": false,
-        "position": "3"
-    },
-    {
-        "card_name": "Samara's Gallery",
-        "number": 19,
-        "shape": "saga",
-        "set": "FLC",
-        "rotated": false,
-        "position": "23"
-    },
-    {
-        "card_name": "D'Zzik, Underworld Distributor",
-        "number": 14,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "6"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "Eludha A Bonder's Story",
-        "number": 15,
-        "shape": "saga",
-        "set": "FLC",
-        "rotated": false,
-        "position": "12"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "Undercity Expedition",
-        "number": 21,
-        "shape": "saga",
-        "set": "FLC",
-        "rotated": false,
-        "position": "2"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
-        "card_name": "er"
-    },
-    {
         "card_name": "Deyinak Silverwood, Director",
         "number": 12,
         "shape": "normal",
         "set": "FLC",
         "rotated": false,
         "position": "0"
-    },
-    {
-        "card_name": "Dila Fauch, Traditionalist",
-        "number": 13,
-        "shape": "normal",
-        "set": "FLC",
-        "rotated": false,
-        "position": "8"
     },
     {
         "card_name": "Portia, Top Bill Actress",
@@ -247,12 +16,90 @@
         "position": "1"
     },
     {
-        "card_name": "The Voughts, Legacy Act",
-        "number": 22,
+        "card_name": "D'Zzik, Underworld Distributor",
+        "number": 14,
         "shape": "normal",
         "set": "FLC",
         "rotated": false,
-        "position": "14"
+        "position": "6"
+    },
+    {
+        "card_name": "Dotty Ablis, Beloved Actress",
+        "number": 2,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "7"
+    },
+    {
+        "card_name": "Be Kind, Rewind",
+        "number": 1,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "5"
+    },
+    {
+        "card_name": "Harsh Director",
+        "number": 5,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "18"
+    },
+    {
+        "card_name": "Returned Thespian",
+        "number": 6,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "22"
+    },
+    {
+        "card_name": "Union Meeting",
+        "number": 10,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "16"
+    },
+    {
+        "card_name": "An Adventure With Friends",
+        "number": 11,
+        "shape": "saga",
+        "set": "FLC",
+        "rotated": false,
+        "position": "4"
+    },
+    {
+        "card_name": "Tragedies on Rose Street",
+        "number": 20,
+        "shape": "saga",
+        "set": "FLC",
+        "rotated": false,
+        "position": "3"
+    },
+    {
+        "card_name": "Undercity Expedition",
+        "number": 21,
+        "shape": "saga",
+        "set": "FLC",
+        "rotated": false,
+        "position": "2"
+    },
+    {
+        "card_name": "Luxurious Geode",
+        "number": 24,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "19"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
     },
     {
         "card_name": "e"
@@ -269,7 +116,95 @@
     {
         "card_name": "er"
     },
-    "a->colorless",
+    "a->TAB",
+    {
+        "card_name": "Dila Fauch, Traditionalist",
+        "number": 13,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "8"
+    },
+    {
+        "card_name": "The Voughts, Legacy Act",
+        "number": 22,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "14"
+    },
+    {
+        "card_name": "Reba, Dancing Bear",
+        "number": 17,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "9"
+    },
+    {
+        "card_name": "Toki, Script Archivist",
+        "number": 4,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "10"
+    },
+    {
+        "card_name": "Domesticated Shipbreaker",
+        "number": 3,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "17"
+    },
+    {
+        "card_name": "Negatives Cutter",
+        "number": 7,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "21"
+    },
+    {
+        "card_name": "Powerful Soliloquy",
+        "number": 8,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "11"
+    },
+    {
+        "card_name": "Set Teardown",
+        "number": 9,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "15"
+    },
+    {
+        "card_name": "Eludha A Bonder's Story",
+        "number": 15,
+        "shape": "saga",
+        "set": "FLC",
+        "rotated": false,
+        "position": "12"
+    },
+    {
+        "card_name": "A Rubblebelt Romance",
+        "number": 18,
+        "shape": "saga",
+        "set": "FLC",
+        "rotated": false,
+        "position": "13"
+    },
+    {
+        "card_name": "Samara's Gallery",
+        "number": 19,
+        "shape": "saga",
+        "set": "FLC",
+        "rotated": false,
+        "position": "23"
+    },
     {
         "card_name": "Glittering Geode",
         "number": 23,
@@ -279,12 +214,44 @@
         "position": "20"
     },
     {
-        "card_name": "Luxurious Geode",
-        "number": 24,
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "e"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "er"
+    },
+    {
+        "card_name": "Lights, Camera, Action!",
+        "number": 0,
         "shape": "normal",
         "set": "FLC",
         "rotated": false,
-        "position": "19"
+        "position": "24"
+    },
+    {
+        "card_name": "Take A Bow",
+        "number": 0,
+        "shape": "normal",
+        "set": "FLC",
+        "rotated": false,
+        "position": "25"
     },
     {
         "card_name": "e"

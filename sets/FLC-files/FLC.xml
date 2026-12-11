@@ -5,7 +5,7 @@
 			<name>FLC</name>
 			<longname>Silverwood Film Festival Commander</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-09-08</releasedate>
+			<releasedate>2026-12-11</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -70,9 +70,8 @@ Sacrifice a land: You gain 2 life.</text>
 		<card>
 			<name>Tragedies on Rose Street</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
-I — You may sacrifice a permanent. If you do, each opponent sacrifices a permanent that shares a card type with it.
-II — Exile each opponent&apos;s graveyard. 
-III — 
+I, II — You may sacrifice a permanent. If you do, each opponent sacrifices a permanent that shares a card type with it.
+III — Exile each opponent&apos;s graveyard. 
 ---
 Whenever you put a lore counter on this Saga, you may pay 1 life. If you do, draw a card.</text>
 			<set rarity="rare" picurl="https://Curio36.github.io/sets/FLC-files/img/3.png" num="20">FLC</set>
@@ -92,8 +91,9 @@ Whenever you put a lore counter on this Saga, you may pay 1 life. If you do, dra
 			<name>An Adventure With Friends</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
 I — Create three 1/1 white Performer creature tokens.
-II — The next spell you cast this turn has convoke. (Your creatures can help cast it. Each creature you tap while casting it pays for {1} or one mana of that creature&apos;s color.)
-III —</text>
+II, III — The next spell you cast this turn has convoke. (Your creatures can help cast it. Each creature you tap while casting it pays for {1} or one mana of that creature&apos;s color.)
+---
+Convoke</text>
 			<set rarity="rare" picurl="https://Curio36.github.io/sets/FLC-files/img/4.png" num="11">FLC</set>
 			<prop>
 				<layout>saga</layout>
@@ -295,7 +295,7 @@ Spells and abilities you control can&apos;t be countered.</text>
 		</card>
 		<card>
 			<name>Set Teardown</name>
-			<text>Organize 4—{2}{G}{G} (You may cast this spell by paying {2}{G}{G} and tapping four creatures you control.)
+			<text>Organize 3—{2}{G}{G} (You may cast this spell by paying {2}{G}{G} and tapping three creatures you control.)
 Exile each artifact, enchantment, and nonbasic land you don&apos;t control. For each land exiled this way, its controller may search their library for a basic land card, put it onto the battlefield, then shuffle.</text>
 			<set rarity="rare" picurl="https://Curio36.github.io/sets/FLC-files/img/15.png" num="9">FLC</set>
 			<prop>
@@ -448,6 +448,38 @@ You don&apos;t lose unspent blue or red mana as steps and phases end.</text>
 				<cmc>6</cmc>
 				<colors>UR</colors>
 				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Lights, Camera, Action!</name>
+			<text></text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/FLC-files/img/24.png" num="0">FLC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type></type>
+				<maintype></maintype>
+				<manacost>WBG</manacost>
+				<cmc>3</cmc>
+				<colors>WBG</colors>
+				<coloridentity>WBG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Take A Bow</name>
+			<text></text>
+			<set rarity="common" picurl="https://Curio36.github.io/sets/FLC-files/img/25.png" num="0">FLC</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type></type>
+				<maintype></maintype>
+				<manacost>GUR</manacost>
+				<cmc>3</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
 			</prop>
 			<tablerow>1</tablerow>
 		</card>

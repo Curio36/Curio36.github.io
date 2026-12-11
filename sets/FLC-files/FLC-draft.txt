@@ -239,6 +239,26 @@
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/FLC-files/img/23.png"
 			}
+		},
+		{
+			"name": "Lights, Camera, Action!",
+			"rarity": "common",
+			"mana_cost": "{W}{B}{G}",
+			"type": "",
+			"collector_number": "0",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/FLC-files/img/24.png"
+			}
+		},
+		{
+			"name": "Take A Bow",
+			"rarity": "common",
+			"mana_cost": "{G}{U}{R}",
+			"type": "",
+			"collector_number": "0",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/FLC-files/img/25.png"
+			}
 		}
 	]
 
@@ -269,7 +289,11 @@
 	2 Samara's Gallery
 [uncommon(3)]
 [common(6)]
+	8 Lights, Camera, Action!
+	8 Take A Bow
 [common | masterpiece(1)]
+	8 Lights, Camera, Action!
+	8 Take A Bow
 [foil(1)]
 	1 Deyinak Silverwood, Director
 	1 Portia, Top Bill Actress
@@ -295,6 +319,8 @@
 	2 Negatives Cutter
 	2 Returned Thespian
 	2 Samara's Gallery
+	12 Lights, Camera, Action!
+	12 Take A Bow
 [wildcard(1)]
 	4 Deyinak Silverwood, Director
 	4 Portia, Top Bill Actress
@@ -320,3 +346,5 @@
 	7 Negatives Cutter
 	7 Returned Thespian
 	7 Samara's Gallery
+	6 Lights, Camera, Action!
+	6 Take A Bow

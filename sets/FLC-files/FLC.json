@@ -26,7 +26,7 @@
             "alias": "",
             "position": "0",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 01"
         },
         {
             "card_name": "Portia, Top Bill Actress",
@@ -47,7 +47,7 @@
             "alias": "",
             "position": "1",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 02"
         },
         {
             "card_name": "Undercity Expedition",
@@ -68,7 +68,7 @@
             "alias": "",
             "position": "2",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 11"
         },
         {
             "card_name": "Tragedies on Rose Street",
@@ -78,10 +78,10 @@
             "number": 20,
             "color_identity": "WB",
             "cost": "{2}{W}{B}",
-            "rules_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI \u2014 You may sacrifice a permanent. If you do, each opponent sacrifices a permanent that shares a card type with it.\nII \u2014 Exile each opponent's graveyard. \nIII \u2014 \n---\nWhenever you put a lore counter on this Saga, you may pay 1 life. If you do, draw a card.",
+            "rules_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI, II \u2014 You may sacrifice a permanent. If you do, each opponent sacrifices a permanent that shares a card type with it.\nIII \u2014 Exile each opponent's graveyard. \n---\nWhenever you put a lore counter on this Saga, you may pay 1 life. If you do, draw a card.",
             "flavor_text": "[i][/i]",
             "pt": "",
-            "special_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI \u2014 You may sacrifice a permanent. If you do, each opponent sacrifices a permanent that shares a card type with it.\nII \u2014 Exile each opponent's graveyard. \nIII \u2014 \n---\nWhenever you put a lore counter on this Saga, you may pay 1 life. If you do, draw a card.",
+            "special_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI, II \u2014 You may sacrifice a permanent. If you do, each opponent sacrifices a permanent that shares a card type with it.\nIII \u2014 Exile each opponent's graveyard. \n---\nWhenever you put a lore counter on this Saga, you may pay 1 life. If you do, draw a card.",
             "shape": "saga",
             "set": "FLC",
             "loyalty": "",
@@ -89,7 +89,7 @@
             "alias": "",
             "position": "3",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 10"
         },
         {
             "card_name": "An Adventure With Friends",
@@ -99,10 +99,10 @@
             "number": 11,
             "color_identity": "WG",
             "cost": "{4}{G}{W}",
-            "rules_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI \u2014 Create three 1/1 white Performer creature tokens.\nII \u2014 The next spell you cast this turn has convoke. [i](Your creatures can help cast it. Each creature you tap while casting it pays for {1} or one mana of that creature's color.)[/i]\nIII \u2014",
+            "rules_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI \u2014 Create three 1/1 white Performer creature tokens.\nII, III \u2014 The next spell you cast this turn has convoke. [i](Your creatures can help cast it. Each creature you tap while casting it pays for {1} or one mana of that creature's color.)[/i]\n---\nConvoke",
             "flavor_text": "[i][/i]",
             "pt": "",
-            "special_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI \u2014 Create three 1/1 white Performer creature tokens.\nII \u2014 The next spell you cast this turn has convoke. [i](Your creatures can help cast it. Each creature you tap while casting it pays for {1} or one mana of that creature's color.)[/i]\nIII \u2014",
+            "special_text": "[i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)[/i]\nI \u2014 Create three 1/1 white Performer creature tokens.\nII, III \u2014 The next spell you cast this turn has convoke. [i](Your creatures can help cast it. Each creature you tap while casting it pays for {1} or one mana of that creature's color.)[/i]\n---\nConvoke",
             "shape": "saga",
             "set": "FLC",
             "loyalty": "",
@@ -110,7 +110,7 @@
             "alias": "",
             "position": "4",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 09"
         },
         {
             "card_name": "Be Kind, Rewind",
@@ -131,7 +131,7 @@
             "alias": "",
             "position": "5",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 05"
         },
         {
             "card_name": "D'Zzik, Underworld Distributor",
@@ -152,7 +152,7 @@
             "alias": "",
             "position": "6",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 03"
         },
         {
             "card_name": "Dotty Ablis, Beloved Actress",
@@ -173,7 +173,7 @@
             "alias": "",
             "position": "7",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 04"
         },
         {
             "card_name": "Dila Fauch, Traditionalist",
@@ -194,7 +194,7 @@
             "alias": "",
             "position": "8",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 01"
         },
         {
             "card_name": "Reba, Dancing Bear",
@@ -215,7 +215,7 @@
             "alias": "",
             "position": "9",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 03"
         },
         {
             "card_name": "Toki, Script Archivist",
@@ -236,7 +236,7 @@
             "alias": "",
             "position": "10",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 04"
         },
         {
             "card_name": "Powerful Soliloquy",
@@ -257,7 +257,7 @@
             "alias": "",
             "position": "11",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 07"
         },
         {
             "card_name": "Eludha A Bonder's Story",
@@ -278,7 +278,7 @@
             "alias": "",
             "position": "12",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 09"
         },
         {
             "card_name": "A Rubblebelt Romance",
@@ -299,7 +299,7 @@
             "alias": "",
             "position": "13",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 10"
         },
         {
             "card_name": "The Voughts, Legacy Act",
@@ -320,7 +320,7 @@
             "alias": "",
             "position": "14",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 02"
         },
         {
             "card_name": "Set Teardown",
@@ -330,7 +330,7 @@
             "number": 9,
             "color_identity": "G",
             "cost": "{6}{G}{G}",
-            "rules_text": "Organize 4\u2014{2}{G}{G} [i](You may cast this spell by paying {2}{G}{G} and tapping four creatures you control.)[/i]\nExile each artifact, enchantment, and nonbasic land you don't control. For each land exiled this way, its controller may search their library for a basic land card, put it onto the battlefield, then shuffle.",
+            "rules_text": "Organize 3\u2014{2}{G}{G} [i](You may cast this spell by paying {2}{G}{G} and tapping three creatures you control.)[/i]\nExile each artifact, enchantment, and nonbasic land you don't control. For each land exiled this way, its controller may search their library for a basic land card, put it onto the battlefield, then shuffle.",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -341,7 +341,7 @@
             "alias": "",
             "position": "15",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 08"
         },
         {
             "card_name": "Union Meeting",
@@ -362,7 +362,7 @@
             "alias": "",
             "position": "16",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 08"
         },
         {
             "card_name": "Domesticated Shipbreaker",
@@ -383,7 +383,7 @@
             "alias": "",
             "position": "17",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 05"
         },
         {
             "card_name": "Harsh Director",
@@ -404,7 +404,7 @@
             "alias": "",
             "position": "18",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 06"
         },
         {
             "card_name": "Luxurious Geode",
@@ -425,7 +425,7 @@
             "alias": "",
             "position": "19",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 12"
         },
         {
             "card_name": "Glittering Geode",
@@ -446,7 +446,7 @@
             "alias": "",
             "position": "20",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 12"
         },
         {
             "card_name": "Negatives Cutter",
@@ -467,7 +467,7 @@
             "alias": "",
             "position": "21",
             "rotated": false,
-            "notes": ""
+            "notes": "!group TAB\n!sort 06"
         },
         {
             "card_name": "Returned Thespian",
@@ -488,7 +488,7 @@
             "alias": "",
             "position": "22",
             "rotated": false,
-            "notes": ""
+            "notes": "!group LCA\n!sort 07"
         },
         {
             "card_name": "Samara's Gallery",
@@ -509,8 +509,50 @@
             "alias": "",
             "position": "23",
             "rotated": false,
+            "notes": "!group TAB\n!sort 11"
+        },
+        {
+            "card_name": "Lights, Camera, Action!",
+            "color": "WBG",
+            "rarity": "common",
+            "type": "",
+            "number": 0,
+            "color_identity": "WBG",
+            "cost": "{W}{B}{G}",
+            "rules_text": "",
+            "flavor_text": "[i][/i]",
+            "pt": "",
+            "special_text": "",
+            "shape": "normal",
+            "set": "FLC",
+            "loyalty": "",
+            "artist": "",
+            "alias": "",
+            "position": "24",
+            "rotated": false,
+            "notes": ""
+        },
+        {
+            "card_name": "Take A Bow",
+            "color": "URG",
+            "rarity": "common",
+            "type": "",
+            "number": 0,
+            "color_identity": "URG",
+            "cost": "{G}{U}{R}",
+            "rules_text": "",
+            "flavor_text": "[i][/i]",
+            "pt": "",
+            "special_text": "",
+            "shape": "normal",
+            "set": "FLC",
+            "loyalty": "",
+            "artist": "",
+            "alias": "",
+            "position": "25",
+            "rotated": false,
             "notes": ""
         }
     ],
-    "version": 2
+    "version": 1
 }

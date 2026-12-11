@@ -5,7 +5,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{R}{G}{W}{U}",
 			"type": "Legendary Creature — Human Cleric",
-			"collector_number": "1",
+			"collector_number": "2",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/HOC-files/img/0.png"
 			}
@@ -15,7 +15,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{G}{W}{U}{B}",
 			"type": "Legendary Creature — Human Cleric",
-			"collector_number": "2",
+			"collector_number": "3",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/HOC-files/img/1.png"
 			}
@@ -25,7 +25,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{W}{U}{B}{R}",
 			"type": "Legendary Creature — Zombie Cleric",
-			"collector_number": "3",
+			"collector_number": "4",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/HOC-files/img/2.png"
 			}
@@ -35,7 +35,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{B}{R}{G}{W}",
 			"type": "Legendary Creature — Elf Cleric",
-			"collector_number": "4",
+			"collector_number": "5",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/HOC-files/img/3.png"
 			}
@@ -45,9 +45,19 @@
 			"rarity": "mythic",
 			"mana_cost": "{U}{B}{R}{G}",
 			"type": "Legendary Creature — Elf Cleric",
-			"collector_number": "5",
+			"collector_number": "6",
 			"image_uris": {
 				"en": "https://Curio36.github.io/sets/HOC-files/img/4.png"
+			}
+		},
+		{
+			"name": "Erlek, Mirror Mage",
+			"rarity": "rare",
+			"mana_cost": "{4}{W}{U}",
+			"type": "Legendary Creature — Human Wizard",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://Curio36.github.io/sets/HOC-files/img/5.png"
 			}
 		}
 	]
@@ -58,6 +68,7 @@
 	1 The Ever-Knowing Tiller
 	1 The Ever-Spreading Dune
 	1 The Ever-Watching Glint
+	2 Erlek, Mirror Mage
 [uncommon(3)]
 [common(6)]
 [common | masterpiece(1)]
@@ -67,9 +78,11 @@
 	1 The Ever-Knowing Tiller
 	1 The Ever-Spreading Dune
 	1 The Ever-Watching Glint
+	2 Erlek, Mirror Mage
 [wildcard(1)]
 	4 The Ever-Bleeding Ink
 	4 The Ever-Gnashing Maw
 	4 The Ever-Knowing Tiller
 	4 The Ever-Spreading Dune
 	4 The Ever-Watching Glint
+	7 Erlek, Mirror Mage
