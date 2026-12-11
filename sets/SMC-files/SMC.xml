@@ -5,7 +5,7 @@
 			<name>SMC</name>
 			<longname>Super Mario Brothers Commander</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-11-24</releasedate>
+			<releasedate>2026-12-10</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -32,7 +32,7 @@ Whenever Lord Fredrik attacks, draw a card for each tapped nonland permanent def
 		<card>
 			<name>Jr. Troopa, Recurring Boss</name>
 			<text>Menace
-Whenever Jr. Troopa or another legendary creature dies, clear a stage. (When you clear a stage, draw a card, then discard a card. Every third stage you clear, you clear a world. Draw a card and create a Treasure token instead.)</text>
+Whenever Jr. Troopa or another legendary creature dies, clear a stage. (Draw a card, then discard a card. Every third stage, you clear a world, draw a card and create a Treasure token instead.)</text>
 			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMC-files/img/1.png" num="14">SMC</set>
 			<prop>
 				<layout>normal</layout>
@@ -213,7 +213,7 @@ At the beginning of your end step, each opponent who lost life this turn faces a
 		<card>
 			<name>Madame Broode, Wedding Manager</name>
 			<text>Protection from Dogs
-When Madame Broode enters, target opponent creates Chompikins, a legendary 6/6 Dog Minion artifact creature token with &quot;Whenever you lose life, each opponent who controls a Noble gains that much life&quot; and &quot;Whenever you discard one or more cards, each opponent who controls a Noble draws that many cards.&quot;</text>
+When Madame Broode enters, target opponent creates Chompikins, a colorless legendary 6/6 Dog Minion artifact creature token with &quot;Whenever you lose life, each opponent who controls a Noble gains that much life&quot; and &quot;Whenever you discard one or more cards, each opponent who controls a Noble draws that many cards.&quot;</text>
 			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMC-files/img/11.png" num="61">SMC</set>
 			<prop>
 				<layout>normal</layout>
@@ -341,7 +341,7 @@ Whenever you gain life, create a Super token attached to up to one target creatu
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Legendary Creature — Fungus Cook</type>
+				<type>Legendary Creature — Fungus Chef</type>
 				<maintype>Creature</maintype>
 				<manacost>3W</manacost>
 				<cmc>4</cmc>
@@ -427,7 +427,7 @@ Whenever you cast a spell from anywhere other than your hand, put a +1/+1 counte
 			<name>Double Cherries</name>
 			<text>Enchant creature
 Enchant creature has myriad. Those tokens aren&apos;t legendary.
-Stock</text>
+Stock (You may cast a copy of this spell from your graveyard by exiling this card in addition to its other costs.)</text>
 			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMC-files/img/23.png" num="22">SMC</set>
 			<prop>
 				<layout>normal</layout>
@@ -499,7 +499,7 @@ Whenever an enchanted creature or enchantment creature you control deals combat 
 		<card>
 			<name>Giant Wiggler</name>
 			<text>Indestructible
-When this creature enters, clear a stage for each creature you control with power 4 or greater. (When you clear a stage, draw a card, then discard a card. Every third stage you clear, you clear a world. Draw a card and create a Treasure token instead.)</text>
+When this creature enters, clear a stage for each creature you control with power 4 or greater. (Draw a card, then discard a card. Every third stage, you clear a world, draw a card and create a Treasure token instead.)</text>
 			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMC-files/img/27.png" num="32">SMC</set>
 			<prop>
 				<layout>normal</layout>
@@ -965,7 +965,7 @@ Other attacking Minions, Nobles, and Villains you control get +1/+0 and have fly
 		<card>
 			<name>Lord Crump, X-Naut Second</name>
 			<text>Minion, Noble, and Villain spells you cast cost {1} less to cast.
-For each creature you control with expendable, increase its expendable value by 1. (For example, if that creature has expendable {1}, it becomes expendable 2 and you create a 2/2 Minion when it dies. If a creature has multiple instances of expendable, increase each one separately.)</text>
+For each creature you control with expendable, increase its expendable value by 1. (For example, if that creature has expendable 1, it becomes expendable 2 and you create a 2/2 Minion when it dies. If a creature has multiple instances of expendable, increase each one separately.) (When this creature dies, create a 1/1 black Minion creature token with &quot;This token can&apos;t block.&quot; When this creature dies, create a 2/2 black Minion creature token with &quot;This token can&apos;t block.&quot;)</text>
 			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMC-files/img/52.png" num="58">SMC</set>
 			<prop>
 				<layout>normal</layout>
@@ -1109,7 +1109,7 @@ Whenever Dry Bowser attacks, mill three cards. You may play one of those cards t
 		</card>
 		<card>
 			<name>Shadow Mario</name>
-			<text>You may have Shadow Mario enter as a copy of any creature on the battlefield, except it&apos;s an Ooze Minion in addition to its other types, it isn&apos;t legendary, and it has expendable 3.</text>
+			<text>You may have this creature enter as a copy of any creature on the battlefield, except it&apos;s an Ooze Minion in addition to its other types, it isn&apos;t legendary, and it has expendable 3. (When this creature dies, create a 3/3 black Minion creature token with &quot;This token can&apos;t block.&quot;)</text>
 			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMC-files/img/60.png" num="68">SMC</set>
 			<prop>
 				<layout>normal</layout>
@@ -1178,7 +1178,7 @@ Encore {6}{U}{U} ({6}{U}{U}, Exile this card from your graveyard: For each oppon
 		</card>
 		<card>
 			<name>The Ba-Boom Brothers</name>
-			<text>Sneak {3}{U}{U} (You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blockers step. They enter tapped and attacking.) (You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
+			<text>Sneak {3}{U}{U} (You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)
 The Ba-Boom Brothers can&apos;t be blocked.
 Whenever The Ba-Boom Brothers deal combat damage to a player, goad target creature that player controls. If they entered this turn, goad each creature that player controls instead.</text>
 			<set rarity="rare" picurl="https://Curio36.github.io/sets/SMC-files/img/64.png" num="7">SMC</set>

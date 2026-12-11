@@ -1,4 +1,212 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+
+
+Lord Fredrik, the Snowmad King
+
+Jr. Troopa, Recurring Boss
+rules_text: Menace
+Whenever Jr. Troopa or another legendary creature dies, clear a stage. [i](When you clear a stage, draw a card, then discard a card. Every third stage you clear, you clear a world. Draw a card and create a Treasure token instead.)[/i] => Menace
+Whenever Jr. Troopa or another legendary creature dies, clear a stage. [i](Draw a card, then discard a card. Every third stage, you clear a world, draw a card and create a Treasure token instead.)[/i]
+
+Spoiled Rotten, Eggplant Brat
+
+Lava Moat Blargg
+
+Spike
+
+Tokotoko Speedster
+
+Big Urchin
+
+Bowser, King Koopa
+
+Bowser's Chance Time
+
+Kamek, Chief Magikoopa
+
+The Koopalings, Mean Mob
+
+Madame Broode, Wedding Manager
+rules_text: Protection from Dogs
+When Madame Broode enters, target opponent creates Chompikins, a legendary 6/6 Dog Minion artifact creature token with “Whenever you lose life, each opponent who controls a Noble gains that much life” and “Whenever you discard one or more cards, each opponent who controls a Noble draws that many cards.” => Protection from Dogs
+When Madame Broode enters, target opponent creates Chompikins, a colorless legendary 6/6 Dog Minion artifact creature token with “Whenever you lose life, each opponent who controls a Noble gains that much life” and “Whenever you discard one or more cards, each opponent who controls a Noble draws that many cards.”
+
+Marx, Star Jester
+
+Stages and Worlds
+
+3-Up Moon
+
+Alternate Costumes
+
+Lakilester, Cool Cloud Rider
+
+Stella, Sparkle Sprite
+
+Tayce T., Toad Town Cook
+type: Legendary Creature — Fungus Cook => Legendary Creature — Fungus Chef
+
+Tippi, Helpful Pixl
+
+Blast Off!
+
+Bobbery, Salty Sea Dog
+
+Daisy, Sport Superstar
+
+Double Cherries
+rules_text: Enchant creature
+Enchant creature has myriad. Those tokens aren't legendary.
+Stock => Enchant creature
+Enchant creature has myriad. Those tokens aren't legendary.
+Stock [i](You may cast a copy of this spell from your graveyard by exiling this card in addition to its other costs.)[/i]
+
+Paper Mario, Team Player
+
+Watt, Baby Spark
+
+Dreamy Giant Form
+
+Giant Wiggler
+rules_text: Indestructible
+When this creature enters, clear a stage for each creature you control with power 4 or greater. [i](When you clear a stage, draw a card, then discard a card. Every third stage you clear, you clear a world. Draw a card and create a Treasure token instead.)[/i] => Indestructible
+When this creature enters, clear a stage for each creature you control with power 4 or greater. [i](Draw a card, then discard a card. Every third stage, you clear a world, draw a card and create a Treasure token instead.)[/i]
+
+Hungry Luma
+
+Prince Florian, Wriggly Wonder
+
+Star Festival
+
+Super Cyclone Bros.
+
+Call the Theets
+
+Captive Peach
+
+DK & Diddy
+
+Duck Hunt Duo
+
+The Fabled Giga Bell
+
+Friendly Footrace
+
+Geno, Star-Powered Puppet
+
+Gold Skin
+
+Hammer Suit
+
+Kooper, Power Shell
+
+Luigi, Second Banana
+
+Mallow, Lost Prince
+
+Mario, Superstar
+
+Peachette, Super Crowned
+
+Prince Peasley, Flamboyant Bean
+
+Starshroom
+
+Super Princess Peach
+
+Vivian, Shadow Sister
+
+Yoshi Kid
+
+Kamek's Toadies
+
+Lord Crump, X-Naut Second
+rules_text: Minion, Noble, and Villain spells you cast cost {1} less to cast.
+For each creature you control with expendable, increase its expendable value by 1. [i](For example, if that creature has expendable {1}, it becomes expendable 2 and you create a 2/2 Minion when it dies. If a creature has multiple instances of expendable, increase each one separately.)[/i] => Minion, Noble, and Villain spells you cast cost {1} less to cast.
+For each creature you control with expendable, increase its expendable value by 1. [i](For example, if that creature has expendable 1, it becomes expendable 2 and you create a 2/2 Minion when it dies. If a creature has multiple instances of expendable, increase each one separately.)[/i] [i](When this creature dies, create a 1/1 black Minion creature token with “This token can't block.” When this creature dies, create a 2/2 black Minion creature token with “This token can't block.”)[/i]
+
+General Guy, Toy Box Terror
+
+Cackletta, Beanbean Witch
+
+Reznor, Dino-Rhino Wheel
+
+King Whomp
+
+Wonder Rush
+
+The Shadow Queen
+
+Dry Bowser
+
+Shadow Mario
+rules_text: You may have Shadow Mario enter as a copy of any creature on the battlefield, except it's an Ooze Minion in addition to its other types, it isn't legendary, and it has expendable 3. => You may have this creature enter as a copy of any creature on the battlefield, except it's an Ooze Minion in addition to its other types, it isn't legendary, and it has expendable 3. [i](When this creature dies, create a 3/3 black Minion creature token with “This token can't block.”)[/i]
+
+Bowser Jr., Terrible Tyke
+
+Gooper Blooper
+
+Burning Bridges
+
+The Ba-Boom Brothers
+rules_text: Sneak {3}{U}{U} [i](You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blockers step. They enter tapped and attacking.)[/i] [i](You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+The Ba-Boom Brothers can't be blocked.
+Whenever The Ba-Boom Brothers deal combat damage to a player, goad target creature that player controls. If they entered this turn, goad each creature that player controls instead. => Sneak {3}{U}{U} [i](You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]
+The Ba-Boom Brothers can't be blocked.
+Whenever The Ba-Boom Brothers deal combat damage to a player, goad target creature that player controls. If they entered this turn, goad each creature that player controls instead.
+
+Wonder Smackerel
+
+Kamek's Library
+
+King Hisstocrat
+
+Wingo, Thieving Roc
+
+Madame Grape
+
+Bowser's Muscle Car V2
+
+King Boo, Haunted Hotelier
+
+The Lord of Lightning
+
+Elite Magikoopa
+
+Volcano Wario's Deflection
+
+Minion
+
+Minion
+
+Minion
+
+Minion
+
+Robot Minion
+
+Treasure
+
+Copy
+
+Star
+
+Super
+
+Performer
+
+Turtle Egg
+
+Fungus Hero
+
+Food
+
+Chompikins
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

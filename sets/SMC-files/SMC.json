@@ -26,7 +26,7 @@
             "alias": "",
             "position": "0",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 09"
         },
         {
             "card_name": "Jr. Troopa, Recurring Boss",
@@ -36,7 +36,7 @@
             "number": 14,
             "color_identity": "B",
             "cost": "{2}{B}",
-            "rules_text": "Menace\nWhenever Jr. Troopa or another legendary creature dies, clear a stage. [i](When you clear a stage, draw a card, then discard a card. Every third stage you clear, you clear a world. Draw a card and create a Treasure token instead.)[/i]",
+            "rules_text": "Menace\nWhenever Jr. Troopa or another legendary creature dies, clear a stage. [i](Draw a card, then discard a card. Every third stage, you clear a world, draw a card and create a Treasure token instead.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "2/3",
             "special_text": "",
@@ -47,7 +47,7 @@
             "alias": "",
             "position": "1",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 12"
         },
         {
             "card_name": "Spoiled Rotten, Eggplant Brat",
@@ -68,7 +68,7 @@
             "alias": "",
             "position": "2",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 16"
         },
         {
             "card_name": "Lava Moat Blargg",
@@ -89,7 +89,7 @@
             "alias": "",
             "position": "3",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 19"
         },
         {
             "card_name": "Spike",
@@ -110,7 +110,7 @@
             "alias": "",
             "position": "4",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 20"
         },
         {
             "card_name": "Tokotoko Speedster",
@@ -131,7 +131,7 @@
             "alias": "",
             "position": "5",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 21"
         },
         {
             "card_name": "Big Urchin",
@@ -152,7 +152,7 @@
             "alias": "",
             "position": "6",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 23"
         },
         {
             "card_name": "Bowser, King Koopa",
@@ -173,7 +173,7 @@
             "alias": "",
             "position": "7",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 01"
         },
         {
             "card_name": "Bowser's Chance Time",
@@ -194,7 +194,7 @@
             "alias": "",
             "position": "8",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 25"
         },
         {
             "card_name": "Kamek, Chief Magikoopa",
@@ -215,7 +215,7 @@
             "alias": "",
             "position": "9",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 02"
         },
         {
             "card_name": "The Koopalings, Mean Mob",
@@ -236,7 +236,7 @@
             "alias": "",
             "position": "10",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 04"
         },
         {
             "card_name": "Madame Broode, Wedding Manager",
@@ -246,7 +246,7 @@
             "number": 61,
             "color_identity": "BR",
             "cost": "{4}{B}{R}",
-            "rules_text": "Protection from Dogs\nWhen Madame Broode enters, target opponent creates Chompikins, a legendary 6/6 Dog Minion artifact creature token with \u201cWhenever you lose life, each opponent who controls a Noble gains that much life\u201d and \u201cWhenever you discard one or more cards, each opponent who controls a Noble draws that many cards.\u201d",
+            "rules_text": "Protection from Dogs\nWhen Madame Broode enters, target opponent creates Chompikins, a colorless legendary 6/6 Dog Minion artifact creature token with \u201cWhenever you lose life, each opponent who controls a Noble gains that much life\u201d and \u201cWhenever you discard one or more cards, each opponent who controls a Noble draws that many cards.\u201d",
             "flavor_text": "[i][/i]",
             "pt": "3/5",
             "special_text": "",
@@ -257,7 +257,7 @@
             "alias": "",
             "position": "11",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 33"
         },
         {
             "card_name": "Marx, Star Jester",
@@ -278,7 +278,7 @@
             "alias": "",
             "position": "12",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 03"
         },
         {
             "card_name": "Stages and Worlds",
@@ -299,7 +299,7 @@
             "alias": "",
             "position": "13",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 15"
         },
         {
             "card_name": "3-Up Moon",
@@ -320,7 +320,7 @@
             "alias": "",
             "position": "14",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 05"
         },
         {
             "card_name": "Alternate Costumes",
@@ -341,7 +341,7 @@
             "alias": "",
             "position": "15",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 06"
         },
         {
             "card_name": "Lakilester, Cool Cloud Rider",
@@ -362,7 +362,7 @@
             "alias": "",
             "position": "16",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 07"
         },
         {
             "card_name": "Stella, Sparkle Sprite",
@@ -383,13 +383,13 @@
             "alias": "",
             "position": "17",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 08"
         },
         {
             "card_name": "Tayce T., Toad Town Cook",
             "color": "W",
             "rarity": "rare",
-            "type": "Legendary Creature \u2014 Fungus Cook",
+            "type": "Legendary Creature \u2014 Fungus Chef",
             "number": 5,
             "color_identity": "W",
             "cost": "{3}{W}",
@@ -404,7 +404,7 @@
             "alias": "",
             "position": "18",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 09"
         },
         {
             "card_name": "Tippi, Helpful Pixl",
@@ -425,7 +425,7 @@
             "alias": "",
             "position": "19",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 10"
         },
         {
             "card_name": "Blast Off!",
@@ -446,7 +446,7 @@
             "alias": "",
             "position": "20",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 11"
         },
         {
             "card_name": "Bobbery, Salty Sea Dog",
@@ -467,7 +467,7 @@
             "alias": "",
             "position": "21",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 12"
         },
         {
             "card_name": "Daisy, Sport Superstar",
@@ -488,7 +488,7 @@
             "alias": "",
             "position": "22",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 13"
         },
         {
             "card_name": "Double Cherries",
@@ -498,7 +498,7 @@
             "number": 22,
             "color_identity": "R",
             "cost": "{2}{R}{R}",
-            "rules_text": "Enchant creature\nEnchant creature has myriad. Those tokens aren't legendary.\nStock",
+            "rules_text": "Enchant creature\nEnchant creature has myriad. Those tokens aren't legendary.\nStock [i](You may cast a copy of this spell from your graveyard by exiling this card in addition to its other costs.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "",
             "special_text": "",
@@ -509,7 +509,7 @@
             "alias": "",
             "position": "23",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 14"
         },
         {
             "card_name": "Paper Mario, Team Player",
@@ -530,7 +530,7 @@
             "alias": "",
             "position": "24",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 15"
         },
         {
             "card_name": "Watt, Baby Spark",
@@ -551,7 +551,7 @@
             "alias": "",
             "position": "25",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 16"
         },
         {
             "card_name": "Dreamy Giant Form",
@@ -572,7 +572,7 @@
             "alias": "",
             "position": "26",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 17"
         },
         {
             "card_name": "Giant Wiggler",
@@ -582,7 +582,7 @@
             "number": 32,
             "color_identity": "G",
             "cost": "{5}{G}{G}",
-            "rules_text": "Indestructible\nWhen this creature enters, clear a stage for each creature you control with power 4 or greater. [i](When you clear a stage, draw a card, then discard a card. Every third stage you clear, you clear a world. Draw a card and create a Treasure token instead.)[/i]",
+            "rules_text": "Indestructible\nWhen this creature enters, clear a stage for each creature you control with power 4 or greater. [i](Draw a card, then discard a card. Every third stage, you clear a world, draw a card and create a Treasure token instead.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "5/5",
             "special_text": "",
@@ -593,7 +593,7 @@
             "alias": "",
             "position": "27",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 18"
         },
         {
             "card_name": "Hungry Luma",
@@ -614,7 +614,7 @@
             "alias": "",
             "position": "28",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 19"
         },
         {
             "card_name": "Prince Florian, Wriggly Wonder",
@@ -635,7 +635,7 @@
             "alias": "",
             "position": "29",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 20"
         },
         {
             "card_name": "Star Festival",
@@ -656,7 +656,7 @@
             "alias": "",
             "position": "30",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 21"
         },
         {
             "card_name": "Super Cyclone Bros.",
@@ -677,7 +677,7 @@
             "alias": "",
             "position": "31",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 22"
         },
         {
             "card_name": "Call the Theets",
@@ -698,7 +698,7 @@
             "alias": "",
             "position": "32",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 23"
         },
         {
             "card_name": "Captive Peach",
@@ -719,7 +719,7 @@
             "alias": "",
             "position": "33",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 24"
         },
         {
             "card_name": "DK & Diddy",
@@ -740,7 +740,7 @@
             "alias": "",
             "position": "34",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 25"
         },
         {
             "card_name": "Duck Hunt Duo",
@@ -761,7 +761,7 @@
             "alias": "",
             "position": "35",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 03"
         },
         {
             "card_name": "The Fabled Giga Bell",
@@ -782,7 +782,7 @@
             "alias": "",
             "position": "36",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 26"
         },
         {
             "card_name": "Friendly Footrace",
@@ -803,7 +803,7 @@
             "alias": "",
             "position": "37",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 27"
         },
         {
             "card_name": "Geno, Star-Powered Puppet",
@@ -824,7 +824,7 @@
             "alias": "",
             "position": "38",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 28"
         },
         {
             "card_name": "Gold Skin",
@@ -845,7 +845,7 @@
             "alias": "",
             "position": "39",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 29"
         },
         {
             "card_name": "Hammer Suit",
@@ -866,7 +866,7 @@
             "alias": "",
             "position": "40",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 30"
         },
         {
             "card_name": "Kooper, Power Shell",
@@ -887,7 +887,7 @@
             "alias": "",
             "position": "41",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 31"
         },
         {
             "card_name": "Luigi, Second Banana",
@@ -908,7 +908,7 @@
             "alias": "",
             "position": "42",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 02"
         },
         {
             "card_name": "Mallow, Lost Prince",
@@ -929,7 +929,7 @@
             "alias": "",
             "position": "43",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 32"
         },
         {
             "card_name": "Mario, Superstar",
@@ -950,7 +950,7 @@
             "alias": "",
             "position": "44",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 01"
         },
         {
             "card_name": "Peachette, Super Crowned",
@@ -971,7 +971,7 @@
             "alias": "",
             "position": "45",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 33"
         },
         {
             "card_name": "Prince Peasley, Flamboyant Bean",
@@ -992,7 +992,7 @@
             "alias": "",
             "position": "46",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 34"
         },
         {
             "card_name": "Starshroom",
@@ -1013,7 +1013,7 @@
             "alias": "",
             "position": "47",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 35"
         },
         {
             "card_name": "Super Princess Peach",
@@ -1034,7 +1034,7 @@
             "alias": "",
             "position": "48",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 04"
         },
         {
             "card_name": "Vivian, Shadow Sister",
@@ -1055,7 +1055,7 @@
             "alias": "",
             "position": "49",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 36"
         },
         {
             "card_name": "Yoshi Kid",
@@ -1076,7 +1076,7 @@
             "alias": "",
             "position": "50",
             "rotated": false,
-            "notes": ""
+            "notes": "!group MuK\n!sort 37"
         },
         {
             "card_name": "Kamek's Toadies",
@@ -1097,7 +1097,7 @@
             "alias": "",
             "position": "51",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 08"
         },
         {
             "card_name": "Lord Crump, X-Naut Second",
@@ -1107,7 +1107,7 @@
             "number": 58,
             "color_identity": "UB",
             "cost": "{2}{U}{B}",
-            "rules_text": "Minion, Noble, and Villain spells you cast cost {1} less to cast.\nFor each creature you control with expendable, increase its expendable value by 1. [i](For example, if that creature has expendable {1}, it becomes expendable 2 and you create a 2/2 Minion when it dies. If a creature has multiple instances of expendable, increase each one separately.)[/i]",
+            "rules_text": "Minion, Noble, and Villain spells you cast cost {1} less to cast.\nFor each creature you control with expendable, increase its expendable value by 1. [i](For example, if that creature has expendable 1, it becomes expendable 2 and you create a 2/2 Minion when it dies. If a creature has multiple instances of expendable, increase each one separately.)[/i] [i](When this creature dies, create a 1/1 black Minion creature token with \u201cThis token can't block.\u201d When this creature dies, create a 2/2 black Minion creature token with \u201cThis token can't block.\u201d)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "4/4",
             "special_text": "",
@@ -1118,7 +1118,7 @@
             "alias": "",
             "position": "52",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 31"
         },
         {
             "card_name": "General Guy, Toy Box Terror",
@@ -1139,7 +1139,7 @@
             "alias": "",
             "position": "53",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 17"
         },
         {
             "card_name": "Cackletta, Beanbean Witch",
@@ -1160,7 +1160,7 @@
             "alias": "",
             "position": "54",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 27"
         },
         {
             "card_name": "Reznor, Dino-Rhino Wheel",
@@ -1181,7 +1181,7 @@
             "alias": "",
             "position": "55",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 14"
         },
         {
             "card_name": "King Whomp",
@@ -1202,7 +1202,7 @@
             "alias": "",
             "position": "56",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 18"
         },
         {
             "card_name": "Wonder Rush",
@@ -1223,7 +1223,7 @@
             "alias": "",
             "position": "57",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 22"
         },
         {
             "card_name": "The Shadow Queen",
@@ -1244,7 +1244,7 @@
             "alias": "",
             "position": "58",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 15"
         },
         {
             "card_name": "Dry Bowser",
@@ -1265,7 +1265,7 @@
             "alias": "",
             "position": "59",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 28"
         },
         {
             "card_name": "Shadow Mario",
@@ -1275,7 +1275,7 @@
             "number": 68,
             "color_identity": "UB",
             "cost": "{2}{U}{B}",
-            "rules_text": "You may have Shadow Mario enter as a copy of any creature on the battlefield, except it's an Ooze Minion in addition to its other types, it isn't legendary, and it has expendable 3.",
+            "rules_text": "You may have this creature enter as a copy of any creature on the battlefield, except it's an Ooze Minion in addition to its other types, it isn't legendary, and it has expendable 3. [i](When this creature dies, create a 3/3 black Minion creature token with \u201cThis token can't block.\u201d)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "0/0",
             "special_text": "",
@@ -1286,7 +1286,7 @@
             "alias": "",
             "position": "60",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 35"
         },
         {
             "card_name": "Bowser Jr., Terrible Tyke",
@@ -1307,7 +1307,7 @@
             "alias": "",
             "position": "61",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 24"
         },
         {
             "card_name": "Gooper Blooper",
@@ -1328,7 +1328,7 @@
             "alias": "",
             "position": "62",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 06"
         },
         {
             "card_name": "Burning Bridges",
@@ -1349,7 +1349,7 @@
             "alias": "",
             "position": "63",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 11"
         },
         {
             "card_name": "The Ba-Boom Brothers",
@@ -1359,7 +1359,7 @@
             "number": 7,
             "color_identity": "U",
             "cost": "{2}{U}",
-            "rules_text": "Sneak {3}{U}{U} [i](You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blockers step. They enter tapped and attacking.)[/i] [i](You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]\nThe Ba-Boom Brothers can't be blocked.\nWhenever The Ba-Boom Brothers deal combat damage to a player, goad target creature that player controls. If they entered this turn, goad each creature that player controls instead.",
+            "rules_text": "Sneak {3}{U}{U} [i](You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blockers step. It enters tapped and attacking.)[/i]\nThe Ba-Boom Brothers can't be blocked.\nWhenever The Ba-Boom Brothers deal combat damage to a player, goad target creature that player controls. If they entered this turn, goad each creature that player controls instead.",
             "flavor_text": "[i][/i]",
             "pt": "1/3",
             "special_text": "",
@@ -1370,7 +1370,7 @@
             "alias": "",
             "position": "64",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 05"
         },
         {
             "card_name": "Wonder Smackerel",
@@ -1391,7 +1391,7 @@
             "alias": "",
             "position": "65",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 10"
         },
         {
             "card_name": "Kamek's Library",
@@ -1412,7 +1412,7 @@
             "alias": "",
             "position": "66",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 07"
         },
         {
             "card_name": "King Hisstocrat",
@@ -1433,7 +1433,7 @@
             "alias": "",
             "position": "67",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 13"
         },
         {
             "card_name": "Wingo, Thieving Roc",
@@ -1454,7 +1454,7 @@
             "alias": "",
             "position": "68",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 37"
         },
         {
             "card_name": "Madame Grape",
@@ -1475,7 +1475,7 @@
             "alias": "",
             "position": "69",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 34"
         },
         {
             "card_name": "Bowser's Muscle Car V2",
@@ -1496,7 +1496,7 @@
             "alias": "",
             "position": "70",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 26"
         },
         {
             "card_name": "King Boo, Haunted Hotelier",
@@ -1517,7 +1517,7 @@
             "alias": "",
             "position": "71",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 30"
         },
         {
             "card_name": "The Lord of Lightning",
@@ -1538,7 +1538,7 @@
             "alias": "",
             "position": "72",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 32"
         },
         {
             "card_name": "Elite Magikoopa",
@@ -1559,7 +1559,7 @@
             "alias": "",
             "position": "73",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 29"
         },
         {
             "card_name": "Volcano Wario's Deflection",
@@ -1580,7 +1580,7 @@
             "alias": "",
             "position": "74",
             "rotated": false,
-            "notes": ""
+            "notes": "!group BoB\n!sort 36"
         },
         {
             "card_name": "Minion",
@@ -1601,7 +1601,7 @@
             "alias": "",
             "position": "75",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 05"
         },
         {
             "card_name": "Minion",
@@ -1622,7 +1622,7 @@
             "alias": "",
             "position": "76",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 06"
         },
         {
             "card_name": "Minion",
@@ -1643,7 +1643,7 @@
             "alias": "",
             "position": "77",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 07"
         },
         {
             "card_name": "Minion",
@@ -1664,7 +1664,7 @@
             "alias": "",
             "position": "78",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 08"
         },
         {
             "card_name": "Robot Minion",
@@ -1685,7 +1685,7 @@
             "alias": "",
             "position": "79",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 09"
         },
         {
             "card_name": "Treasure",
@@ -1706,7 +1706,7 @@
             "alias": "",
             "position": "80",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 14"
         },
         {
             "card_name": "Copy",
@@ -1727,7 +1727,7 @@
             "alias": "",
             "position": "81",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 01"
         },
         {
             "card_name": "Star",
@@ -1748,7 +1748,7 @@
             "alias": "",
             "position": "82",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 02"
         },
         {
             "card_name": "Super",
@@ -1769,7 +1769,7 @@
             "alias": "",
             "position": "83",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 03"
         },
         {
             "card_name": "Performer",
@@ -1790,7 +1790,7 @@
             "alias": "",
             "position": "84",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 04"
         },
         {
             "card_name": "Turtle Egg",
@@ -1811,7 +1811,7 @@
             "alias": "",
             "position": "85",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 10"
         },
         {
             "card_name": "Fungus Hero",
@@ -1832,7 +1832,7 @@
             "alias": "",
             "position": "86",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 11"
         },
         {
             "card_name": "Food",
@@ -1853,7 +1853,7 @@
             "alias": "",
             "position": "87",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 13"
         },
         {
             "card_name": "Chompikins",
@@ -1874,8 +1874,8 @@
             "alias": "",
             "position": "88",
             "rotated": false,
-            "notes": ""
+            "notes": "!group Tokens\n!sort 12"
         }
     ],
-    "version": 1
+    "version": 2
 }
