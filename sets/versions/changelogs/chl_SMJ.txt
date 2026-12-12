@@ -1,4 +1,99 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+Peepa Daredevil added.
+Blustering Ty-Foo added.
+Super Scope added.
+Huckit Crab added.
+Striker Guys added.
+Fuzzy Obstacle added.
+Boss Sumo Bro added.
+Bramball added.
+Acorn Heights Stingby added.
+Raging Bully added.
+Rough Walleye added.
+
+Rock Paper Wizardry removed.
+
+
+type: Legendary Creature — Human Hero => 
+cost: {1}{W} => 
+rules_text: Vigilance
+Whenever an enchantment you control enters, you gain 1 life and scry 1. => 
+pt: 2/3 => 
+
+
+type: Legendary Creature — Human Hero => 
+cost: {1}{W} => 
+rules_text: Vigilance
+Whenever an enchantment you control enters, you gain 1 life and scry 1. => 
+pt: 2/3 => 
+
+Rock Paper Wizardry
+cost: {2}{U}{U} => {1}{U}{U}
+rules_text: You and target player each draw a card, then simultaneously reveal a card from your hand. If you revealed a creature card and that player revealed a noncreature permanent card, you draw three cards. The same is true if you revealed a noncreature permanent card and that player revealed an instant or sorcery card or if you revealed an instant or sorcery card and that player revealed a creature card. Otherwise, you and that player each draw a card. => Clash with target opponent. If you win the clash, draw three cards. Otherwise you and that player each draw two cards. [i](Each clashing player reveals the top card of their library, then puts that card on the top or bottom. A player wins if their card had a higher mana value.)[/i]
+
+Volbonan Stew-Tenders
+
+Courteous Bonneter
+
+Jolly Tostarenans
+
+Glamorous Lochlady
+
+New Donk Crazy Cap Reps
+
+Intrusive Waddlewing
+
+Kingfin, Bonefin Ruler
+
+Frenzied Bonefins
+
+Fish Bone
+
+Greaper
+
+Shiverian Racer
+
+Beach-Lounging Bubblainian
+
+King Kaliente
+
+Sorbetti, Freeze Flake Fiend
+
+Major Burrows, Mining Command
+
+Bone Rattler
+
+Bouldergeist, the Rough-Hewn
+
+King Ka-thunk
+
+Racetrack Dino
+
+Desert Hills Batadon
+
+Petey, Imposing Piranha
+
+Lubba, Starship Mario Captain
+rules_text: Flying
+When Lubba enters, target land you control becomes a 4/4 Vehicle artifact with flying, vigilance, haste, and crew 3 in addition to its other types. [i](Tap any number of creatures you control with total power 3 or more: This Star Pilot becomes an artifact creature until end of turn.)[/i] => Flying
+When Lubba enters, target land you control becomes a 4/4 Vehicle artifact with flying, vigilance, haste, and crew 3 in addition to its other types for as long as Lubba is on the battlefield.
+
+Ant Troopers
+
+Big Ant Trooper
+
+Horned Ant Trooper
+
+Conkdor
+
+Bony Beetle
+
+Bone Goombas
+
+
+VERSION 2 CHANGELOG
 ====================
 
 Petey, Imposing Piranha added.
